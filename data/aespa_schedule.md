@@ -1,5 +1,5 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-02 16:52 (KST).
+Mis à jour le 2026-12-03 02:26 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-03 — Maison Boucheron 'Winter in Paris' Opening Event @ Grand Hyatt Seoul (Karina) [nouveau] [modifié] (édité le 2026-12-01) — pas de source
