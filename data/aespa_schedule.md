@@ -1,14 +1,14 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-03 21:30 (KST).
+Mis à jour le 2026-12-04 06:29 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
-- 2026-12-03 — Maison Boucheron 'Winter in Paris' Opening Event @ Grand Hyatt Seoul (Karina) [nouveau] [modifié] (édité le 2026-12-02) — pas de source
+- 2026-12-03 — Maison Boucheron 'Winter in Paris' Opening Event @ Grand Hyatt Seoul (Karina) [modifié] (édité le 2026-12-02) — pas de source
 - 2026-12-02 — [ae:scenes] Aeri-jjang Trapped in a 'Prison of Compliments' 🥰✨ (GISELLE Cosmopolitan Photoshoot Behind the Scenes) [nouveau] [modifié] (édité le 2026-12-02) — https://www.youtube.com/watch?v=jx8Vuj5AH4Y
-- 2026-12-02 — aespa x Eartha Kitt "Santa Baby" Official Visualizer [nouveau] [modifié] (édité le 2026-12-01) — https://www.youtube.com/watch?v=Oh8Gy7MXJ1k
-- 2026-11-29 — [Instagram] live (Giselle) [modifié] (édité le 2026-12-01) — https://www.youtube.com/watch?v=vriINhyCx8c — {{Time}}
+- 2026-12-02 — aespa x Eartha Kitt "Santa Baby" Official Visualizer  (édité le 2026-12-01) — https://www.youtube.com/watch?v=Oh8Gy7MXJ1k
+- 2026-11-29 — [Instagram] live (Giselle)  (édité le 2026-12-01) — https://www.youtube.com/watch?v=vriINhyCx8c — {{Time}}
 
 [ENG SUB](https://www.youtube.com/watch?v=f96ANbZjTBE)
-- 2026-11-26 — [Weverse] live (Winter) [modifié] (édité le 2026-12-01) — https://weverse.io/aespa/live/4-244260306 — [ENG SUB](https://www.youtube.com/watch?v=rsDaeiVn06E)
+- 2026-11-26 — [Weverse] live (Winter)  (édité le 2026-12-01) — https://weverse.io/aespa/live/4-244260306 — [ENG SUB](https://www.youtube.com/watch?v=rsDaeiVn06E)
 - 2026-11-30 — [Instagram] live (Ningning)  (édité le 2026-11-29) — https://www.youtube.com/watch?v=hg9usXgDGeQ
 - 2026-11-30 — [Instagram] live (Giselle & Ningning)  (édité le 2026-11-29) — https://www.youtube.com/watch?v=3UthbquF6C8 — {{Time}}
 - 2026-08-22 — TMElive International Music Awards  (édité le 2026-11-28) — https://x.com/TME_official_/status/2075414724095975536
