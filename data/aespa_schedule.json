@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T02:26:29.760437+09:00",
+ "generated_at": "2026-12-03T21:30:44.629730+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -31,12 +31,21 @@
     "level": "major"
    },
    {
+    "title": "[ae:scenes] Aeri-jjang Trapped in a 'Prison of Compliments' 🥰✨ (GISELLE Cosmopolitan Photoshoot Behind the Scenes)",
+    "start": "2026-12-02T22:00:00",
+    "color": "#fe7",
+    "id": "261202_ginYEK",
+    "created_at": "2026-12-02T14:45:10.000Z",
+    "last_updated": "2026-12-02T14:45:10.000Z",
+    "level": "major"
+   },
+   {
     "title": "Maison Boucheron 'Winter in Paris' Opening Event @ Grand Hyatt Seoul (Karina)",
-    "start": "2026-12-03",
+    "start": "2026-12-03T16:00:00",
     "color": "#f77",
     "id": "261203_0A876j",
     "created_at": "2026-12-01T21:25:12.000Z",
-    "last_updated": "2026-12-01T21:25:12.000Z",
+    "last_updated": "2026-12-02T22:17:14.000Z",
     "level": "major"
    },
    {
@@ -188,7 +197,18 @@
    "updated": true,
    "links": [],
    "note": "",
-   "last_edited": "2026-12-01"
+   "last_edited": "2026-12-02"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "[ae:scenes] Aeri-jjang Trapped in a 'Prison of Compliments' 🥰✨ (GISELLE Cosmopolitan Photoshoot Behind the Scenes)",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=jx8Vuj5AH4Y"
+   ],
+   "note": "",
+   "last_edited": "2026-12-02"
   },
   {
    "date": "2026-12-02",
@@ -266,59 +286,6 @@
    ],
    "note": "",
    "last_edited": "2026-11-27"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Ralph Lauren Holiday Experience 2026 @ COEX Plaza",
-   "new": false,
-   "updated": false,
-   "links": [],
-   "note": "",
-   "last_edited": "2026-11-27"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "[TV] Music Station 'Xmas Special in 2026'",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://x.com/aespaJPofficial/status/2126300010790666401"
-   ],
-   "note": "",
-   "last_edited": "2026-11-27"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "[ae:scenes] ⚠️Beware of flying fur⚠️ (KARINA MLB Behind-the-Scenes)",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://www.youtube.com/watch?v=-0YPFMWwZ4c"
-   ],
-   "note": "",
-   "last_edited": "2026-11-27"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "\"KISS N TELL (English Ver.)\" Released",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://www.youtube.com/watch?v=70F5Bq8kPLg"
-   ],
-   "note": "",
-   "last_edited": "2026-11-26"
-  },
-  {
-   "date": "2026-12-01",
-   "title": "[TV] ABC \"The Wonderful World of Disney: Holiday Spectacular\"",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://x.com/ABCNetwork/status/2126104988954796246"
-   ],
-   "note": "Stream next day on Disney+, Hulu, and YouTube.",
-   "last_edited": "2026-11-26"
   }
  ]
 }
