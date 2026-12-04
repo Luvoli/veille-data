@@ -1,10 +1,12 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-04 19:59 (KST).
+Mis à jour le 2026-12-05 03:56 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
+- 2026-12-04 — [ae:scenes] A gaze you desperately want to get entangled in 🖤 (NINGNING W Korea X GUCCI behind) [nouveau] [modifié] (édité le 2026-12-04) — https://www.youtube.com/watch?v=QV6RL6dQQYM
+- 2026-12-04 — BVLGARI Hangzhou MixC Light-up Ceremony (Ningning) [nouveau] [modifié] (édité le 2026-12-04) — pas de source
 - 2026-12-04 — Seoul to Hangzhou (Ningning) [nouveau] [modifié] (édité le 2026-12-03) — https://www.instagram.com/p/Dggm-pvzu5k/
 - 2026-12-03 — Maison Boucheron 'Winter in Paris' Opening Event @ Grand Hyatt Seoul (Karina) [modifié] (édité le 2026-12-02) — pas de source
-- 2026-12-02 — [ae:scenes] Aeri-jjang Trapped in a 'Prison of Compliments' 🥰✨ (GISELLE Cosmopolitan Photoshoot Behind the Scenes) [nouveau] [modifié] (édité le 2026-12-02) — https://www.youtube.com/watch?v=jx8Vuj5AH4Y
+- 2026-12-02 — [ae:scenes] Aeri-jjang Trapped in a 'Prison of Compliments' 🥰✨ (GISELLE Cosmopolitan Photoshoot Behind the Scenes)  (édité le 2026-12-02) — https://www.youtube.com/watch?v=jx8Vuj5AH4Y
 - 2026-12-02 — aespa x Eartha Kitt "Santa Baby" Official Visualizer  (édité le 2026-12-01) — https://www.youtube.com/watch?v=Oh8Gy7MXJ1k
 - 2026-11-29 — [Instagram] live (Giselle)  (édité le 2026-12-01) — https://www.youtube.com/watch?v=vriINhyCx8c — {{Time}}
 
@@ -21,6 +23,8 @@ Mis à jour le 2026-12-04 19:59 (KST).
 - 2026-12-03 16:00 — Maison Boucheron 'Winter in Paris' Opening Event @ Grand Hyatt Seoul (Karina) [ajouté 2026-12-01, modifié 2026-12-02]
 - 2026-12-04 11:00 — Seoul to Hangzhou (Ningning) (mineur) [ajouté 2026-12-03, modifié 2026-12-03]
 - 2026-12-04 17:00 — [Coupang Play] Just Makeup Season 2 (Winter) [ajouté 2026-11-19, modifié 2026-11-19]
+- 2026-12-04 19:30 — BVLGARI Hangzhou MixC Light-up Ceremony (Ningning) [ajouté 2026-12-04, modifié 2026-12-04]
+- 2026-12-04 22:00 — [ae:scenes] A gaze you desperately want to get entangled in 🖤 (NINGNING W Korea X GUCCI behind) [ajouté 2026-12-04, modifié 2026-12-04]
 - 2026-12-09 18:30 — Fuji TV "FNS Kayousai 2026" [ajouté 2026-11-02, modifié 2026-11-02]
 - 2026-12-10 — "KISS N TELL Happy Holiday Event" (Fansign) in Tokyo [ajouté 2026-11-12, modifié 2026-11-12]
 - 2026-12-12 — [TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN [ajouté 2026-09-11, modifié 2026-09-11]
