@@ -1,19 +1,17 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-05 03:56 (KST).
+Mis à jour le 2026-12-05 12:34 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-04 — [ae:scenes] A gaze you desperately want to get entangled in 🖤 (NINGNING W Korea X GUCCI behind) [nouveau] [modifié] (édité le 2026-12-04) — https://www.youtube.com/watch?v=QV6RL6dQQYM
 - 2026-12-04 — BVLGARI Hangzhou MixC Light-up Ceremony (Ningning) [nouveau] [modifié] (édité le 2026-12-04) — pas de source
 - 2026-12-04 — Seoul to Hangzhou (Ningning) [nouveau] [modifié] (édité le 2026-12-03) — https://www.instagram.com/p/Dggm-pvzu5k/
-- 2026-12-03 — Maison Boucheron 'Winter in Paris' Opening Event @ Grand Hyatt Seoul (Karina) [modifié] (édité le 2026-12-02) — pas de source
+- 2026-12-03 — Maison Boucheron 'Winter in Paris' Opening Event @ Grand Hyatt Seoul (Karina)  (édité le 2026-12-02) — pas de source
 - 2026-12-02 — [ae:scenes] Aeri-jjang Trapped in a 'Prison of Compliments' 🥰✨ (GISELLE Cosmopolitan Photoshoot Behind the Scenes)  (édité le 2026-12-02) — https://www.youtube.com/watch?v=jx8Vuj5AH4Y
 - 2026-12-02 — aespa x Eartha Kitt "Santa Baby" Official Visualizer  (édité le 2026-12-01) — https://www.youtube.com/watch?v=Oh8Gy7MXJ1k
 - 2026-11-29 — [Instagram] live (Giselle)  (édité le 2026-12-01) — https://www.youtube.com/watch?v=vriINhyCx8c — {{Time}}
 
 [ENG SUB](https://www.youtube.com/watch?v=f96ANbZjTBE)
 - 2026-11-26 — [Weverse] live (Winter)  (édité le 2026-12-01) — https://weverse.io/aespa/live/4-244260306 — [ENG SUB](https://www.youtube.com/watch?v=rsDaeiVn06E)
-- 2026-11-30 — [Instagram] live (Ningning)  (édité le 2026-11-29) — https://www.youtube.com/watch?v=hg9usXgDGeQ
-- 2026-11-30 — [Instagram] live (Giselle & Ningning)  (édité le 2026-11-29) — https://www.youtube.com/watch?v=3UthbquF6C8 — {{Time}}
 
 ## 2026-12
 - 2026-12-01 10:00 — [TV] ABC "The Wonderful World of Disney: Holiday Spectacular" [ajouté 2026-11-19, modifié 2026-11-26]
