@@ -1,10 +1,10 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-06 12:10 (KST).
+Mis à jour le 2026-12-07 03:40 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-04 — [Weverse] live: Ch (Winter) [nouveau] [modifié] (édité le 2026-12-04) — https://www.youtube.com/watch?v=9pzTOhStMV4 — [Weverse Link](https://weverse.io/aespa/live/4-244582092)
-- 2026-12-04 — [ae:scenes] A gaze you desperately want to get entangled in 🖤 (NINGNING W Korea X GUCCI behind) [nouveau] [modifié] (édité le 2026-12-04) — https://www.youtube.com/watch?v=QV6RL6dQQYM
-- 2026-12-04 — BVLGARI Hangzhou MixC Light-up Ceremony (Ningning) [nouveau] [modifié] (édité le 2026-12-04) — pas de source
+- 2026-12-04 — [ae:scenes] A gaze you desperately want to get entangled in 🖤 (NINGNING W Korea X GUCCI behind)  (édité le 2026-12-04) — https://www.youtube.com/watch?v=QV6RL6dQQYM
+- 2026-12-04 — BVLGARI Hangzhou MixC Light-up Ceremony (Ningning)  (édité le 2026-12-04) — pas de source
 - 2026-12-04 — Seoul to Hangzhou (Ningning)  (édité le 2026-12-03) — https://www.instagram.com/p/Dggm-pvzu5k/
 - 2026-12-03 — Maison Boucheron 'Winter in Paris' Opening Event @ Grand Hyatt Seoul (Karina)  (édité le 2026-12-02) — pas de source
 - 2026-12-02 — [ae:scenes] Aeri-jjang Trapped in a 'Prison of Compliments' 🥰✨ (GISELLE Cosmopolitan Photoshoot Behind the Scenes)  (édité le 2026-12-02) — https://www.youtube.com/watch?v=jx8Vuj5AH4Y
