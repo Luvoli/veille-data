@@ -1,5 +1,5 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-06 03:44 (KST).
+Mis à jour le 2026-12-06 12:10 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-04 — [Weverse] live: Ch (Winter) [nouveau] [modifié] (édité le 2026-12-04) — https://www.youtube.com/watch?v=9pzTOhStMV4 — [Weverse Link](https://weverse.io/aespa/live/4-244582092)
