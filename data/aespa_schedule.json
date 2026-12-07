@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T03:40:30.742408+09:00",
+ "generated_at": "2026-12-07T12:20:53.020275+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -229,8 +229,8 @@
   {
    "date": "2026-12-04",
    "title": "[Weverse] live: Ch (Winter)",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=9pzTOhStMV4"
    ],

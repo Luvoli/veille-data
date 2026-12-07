@@ -1,8 +1,8 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-07 03:40 (KST).
+Mis à jour le 2026-12-07 12:20 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
-- 2026-12-04 — [Weverse] live: Ch (Winter) [nouveau] [modifié] (édité le 2026-12-04) — https://www.youtube.com/watch?v=9pzTOhStMV4 — [Weverse Link](https://weverse.io/aespa/live/4-244582092)
+- 2026-12-04 — [Weverse] live: Ch (Winter)  (édité le 2026-12-04) — https://www.youtube.com/watch?v=9pzTOhStMV4 — [Weverse Link](https://weverse.io/aespa/live/4-244582092)
 - 2026-12-04 — [ae:scenes] A gaze you desperately want to get entangled in 🖤 (NINGNING W Korea X GUCCI behind)  (édité le 2026-12-04) — https://www.youtube.com/watch?v=QV6RL6dQQYM
 - 2026-12-04 — BVLGARI Hangzhou MixC Light-up Ceremony (Ningning)  (édité le 2026-12-04) — pas de source
 - 2026-12-04 — Seoul to Hangzhou (Ningning)  (édité le 2026-12-03) — https://www.instagram.com/p/Dggm-pvzu5k/
