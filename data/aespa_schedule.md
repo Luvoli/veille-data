@@ -1,7 +1,8 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-07 12:20 (KST).
+Mis à jour le 2026-12-08 08:45 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
+- 2026-12-07 — Seoul to Tokyo (Giselle & Ningning) [nouveau] [modifié] (édité le 2026-12-06) — https://www.youtube.com/watch?v=wssB0PiUw-U — {{Time}}
 - 2026-12-04 — [Weverse] live: Ch (Winter)  (édité le 2026-12-04) — https://www.youtube.com/watch?v=9pzTOhStMV4 — [Weverse Link](https://weverse.io/aespa/live/4-244582092)
 - 2026-12-04 — [ae:scenes] A gaze you desperately want to get entangled in 🖤 (NINGNING W Korea X GUCCI behind)  (édité le 2026-12-04) — https://www.youtube.com/watch?v=QV6RL6dQQYM
 - 2026-12-04 — BVLGARI Hangzhou MixC Light-up Ceremony (Ningning)  (édité le 2026-12-04) — pas de source
@@ -25,6 +26,7 @@ Mis à jour le 2026-12-07 12:20 (KST).
 - 2026-12-04 19:30 — BVLGARI Hangzhou MixC Light-up Ceremony (Ningning) [ajouté 2026-12-04, modifié 2026-12-04]
 - 2026-12-04 22:00 — [ae:scenes] A gaze you desperately want to get entangled in 🖤 (NINGNING W Korea X GUCCI behind) [ajouté 2026-12-04, modifié 2026-12-04]
 - 2026-12-04 22:18 — [Weverse] live: Ch (Winter) [ajouté 2026-12-04, modifié 2026-12-04]
+- 2026-12-07 15:00 — Seoul to Tokyo (Giselle & Ningning) (mineur) [ajouté 2026-12-06, modifié 2026-12-06]
 - 2026-12-09 18:30 — Fuji TV "FNS Kayousai 2026" [ajouté 2026-11-02, modifié 2026-11-02]
 - 2026-12-10 — "KISS N TELL Happy Holiday Event" (Fansign) in Tokyo [ajouté 2026-11-12, modifié 2026-11-12]
 - 2026-12-12 — [TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN [ajouté 2026-09-11, modifié 2026-09-11]
