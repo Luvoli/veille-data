@@ -1,5 +1,5 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-08 16:36 (KST).
+Mis à jour le 2026-12-09 06:53 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-07 — Seoul to Tokyo (Giselle & Ningning) [nouveau] [modifié] (édité le 2026-12-06) — https://www.youtube.com/watch?v=wssB0PiUw-U — {{Time}}
