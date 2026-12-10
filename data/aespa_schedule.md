@@ -1,5 +1,5 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-09 15:39 (KST).
+Mis à jour le 2026-12-10 09:48 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-09 — [Weverse] live (Karina) [nouveau] [modifié] (édité le 2026-12-08) — https://weverse.io/aespa/live/4-244744958
@@ -7,9 +7,6 @@ Mis à jour le 2026-12-09 15:39 (KST).
 - 2026-12-09 — Seoul to Tokyo (Karina & Winter) [nouveau] [modifié] (édité le 2026-12-08) — https://www.youtube.com/watch?v=HsQyveub1Os — {{Time}}
 - 2026-12-07 — Seoul to Tokyo (Giselle & Ningning)  (édité le 2026-12-06) — https://www.youtube.com/watch?v=wssB0PiUw-U — {{Time}}
 - 2026-12-04 — [Weverse] live: Ch (Winter)  (édité le 2026-12-04) — https://www.youtube.com/watch?v=9pzTOhStMV4 — [Weverse Link](https://weverse.io/aespa/live/4-244582092)
-- 2026-12-04 — [ae:scenes] A gaze you desperately want to get entangled in 🖤 (NINGNING W Korea X GUCCI behind)  (édité le 2026-12-04) — https://www.youtube.com/watch?v=QV6RL6dQQYM
-- 2026-12-04 — BVLGARI Hangzhou MixC Light-up Ceremony (Ningning)  (édité le 2026-12-04) — pas de source
-- 2026-12-04 — Seoul to Hangzhou (Ningning)  (édité le 2026-12-03) — https://www.instagram.com/p/Dggm-pvzu5k/
 
 ## 2026-12
 - 2026-12-01 10:00 — [TV] ABC "The Wonderful World of Disney: Holiday Spectacular" [ajouté 2026-11-19, modifié 2026-11-26]
