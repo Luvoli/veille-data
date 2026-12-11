@@ -1,12 +1,12 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-10 19:20 (KST).
+Mis à jour le 2026-12-11 12:17 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
-- 2026-12-09 — [Weverse] live (Karina) [nouveau] [modifié] (édité le 2026-12-08) — https://weverse.io/aespa/live/4-244744958
-- 2026-12-07 — Seeing MY warms my heart🖤❤️ │ Happy Birthday NINGNING🦋 (2026 NINGNING B-day PARTY: '02/ECHOES Behind) [nouveau] [modifié] (édité le 2026-12-08) — https://www.youtube.com/watch?v=7uGdkTAid0M
-- 2026-12-09 — Seoul to Tokyo (Karina & Winter) [nouveau] [modifié] (édité le 2026-12-08) — https://www.youtube.com/watch?v=HsQyveub1Os — {{Time}}
+- 2026-12-26 — [TV] ABC "The Disney Parks Magical Christmas Day Parade" [nouveau] [modifié] (édité le 2026-12-10) — https://www.instagram.com/p/Dgxo5W4PrG5/
+- 2026-12-09 — [Weverse] live (Karina)  (édité le 2026-12-08) — https://weverse.io/aespa/live/4-244744958
+- 2026-12-07 — Seeing MY warms my heart🖤❤️ │ Happy Birthday NINGNING🦋 (2026 NINGNING B-day PARTY: '02/ECHOES Behind)  (édité le 2026-12-08) — https://www.youtube.com/watch?v=7uGdkTAid0M
+- 2026-12-09 — Seoul to Tokyo (Karina & Winter)  (édité le 2026-12-08) — https://www.youtube.com/watch?v=HsQyveub1Os — {{Time}}
 - 2026-12-07 — Seoul to Tokyo (Giselle & Ningning)  (édité le 2026-12-06) — https://www.youtube.com/watch?v=wssB0PiUw-U — {{Time}}
-- 2026-12-04 — [Weverse] live: Ch (Winter)  (édité le 2026-12-04) — https://www.youtube.com/watch?v=9pzTOhStMV4 — [Weverse Link](https://weverse.io/aespa/live/4-244582092)
 
 ## 2026-12
 - 2026-12-01 10:00 — [TV] ABC "The Wonderful World of Disney: Holiday Spectacular" [ajouté 2026-11-19, modifié 2026-11-26]
@@ -27,6 +27,7 @@ Mis à jour le 2026-12-10 19:20 (KST).
 - 2026-12-10 — "KISS N TELL Happy Holiday Event" (Fansign) in Tokyo [ajouté 2026-11-12, modifié 2026-11-12]
 - 2026-12-12 — [TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN [ajouté 2026-09-11, modifié 2026-09-11]
 - 2026-12-25 16:30 — [TV] Music Station 'Xmas Special in 2026' [ajouté 2026-11-27, modifié 2026-11-27]
+- 2026-12-26 00:00 — [TV] ABC "The Disney Parks Magical Christmas Day Parade" [ajouté 2026-12-10, modifié 2026-12-10]
 - 2026-12-31 — [TV] MBC Gayo Daejejeon (MC Karina) [ajouté 2026-11-22, modifié 2026-11-22]
 
 ## 2027-01

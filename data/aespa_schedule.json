@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:20:24.919260+09:00",
+ "generated_at": "2026-12-11T12:17:31.989364+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -166,6 +166,15 @@
     "level": "major"
    },
    {
+    "title": "[TV] ABC \"The Disney Parks Magical Christmas Day Parade\"",
+    "start": "2026-12-26T00:00:00",
+    "color": "#f77",
+    "id": "261226_7vzA1G",
+    "created_at": "2026-12-10T08:27:53.000Z",
+    "last_updated": "2026-12-10T08:27:53.000Z",
+    "level": "major"
+   },
+   {
     "title": "[TV] MBC Gayo Daejejeon (MC Karina)",
     "start": "2026-12-31",
     "color": "#f77",
@@ -263,10 +272,21 @@
  },
  "recent_changes": [
   {
-   "date": "2026-12-09",
-   "title": "[Weverse] live (Karina)",
+   "date": "2026-12-26",
+   "title": "[TV] ABC \"The Disney Parks Magical Christmas Day Parade\"",
    "new": true,
    "updated": true,
+   "links": [
+    "https://www.instagram.com/p/Dgxo5W4PrG5/"
+   ],
+   "note": "",
+   "last_edited": "2026-12-10"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "[Weverse] live (Karina)",
+   "new": false,
+   "updated": false,
    "links": [
     "https://weverse.io/aespa/live/4-244744958"
    ],
@@ -276,8 +296,8 @@
   {
    "date": "2026-12-07",
    "title": "Seeing MY warms my heart🖤❤️ │ Happy Birthday NINGNING🦋 (2026 NINGNING B-day PARTY: '02/ECHOES Behind)",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=7uGdkTAid0M"
    ],
@@ -287,8 +307,8 @@
   {
    "date": "2026-12-09",
    "title": "Seoul to Tokyo (Karina & Winter)",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=HsQyveub1Os"
    ],
@@ -305,17 +325,6 @@
    ],
    "note": "{{Time}}",
    "last_edited": "2026-12-06"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "[Weverse] live: Ch (Winter)",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://www.youtube.com/watch?v=9pzTOhStMV4"
-   ],
-   "note": "[Weverse Link](https://weverse.io/aespa/live/4-244582092)",
-   "last_edited": "2026-12-04"
   }
  ]
 }
