@@ -1,5 +1,5 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-11 12:17 (KST).
+Mis à jour le 2026-12-11 20:31 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-26 — [TV] ABC "The Disney Parks Magical Christmas Day Parade" [nouveau] [modifié] (édité le 2026-12-10) — https://www.instagram.com/p/Dgxo5W4PrG5/
