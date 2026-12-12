@@ -1,9 +1,9 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-12 12:13 (KST).
+Mis à jour le 2026-12-12 20:49 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-11 — It's a really precious song to me 🎤🎶│ Happy Birthday GISELLE🌙 (2026 GISELLE B-day PARTY 'In MY Blood' & 'Love Riot' MV Behind) [nouveau] [modifié] (édité le 2026-12-11) — https://www.youtube.com/watch?v=R2-QXPJO0NY
-- 2026-12-26 — [TV] ABC "The Disney Parks Magical Christmas Day Parade" [nouveau] [modifié] (édité le 2026-12-10) — https://www.instagram.com/p/Dgxo5W4PrG5/
+- 2026-12-26 — [TV] ABC "The Disney Parks Magical Christmas Day Parade"  (édité le 2026-12-10) — https://www.instagram.com/p/Dgxo5W4PrG5/
 - 2026-12-09 — [Weverse] live (Karina)  (édité le 2026-12-08) — https://weverse.io/aespa/live/4-244744958
 - 2026-12-07 — Seeing MY warms my heart🖤❤️ │ Happy Birthday NINGNING🦋 (2026 NINGNING B-day PARTY: '02/ECHOES Behind)  (édité le 2026-12-08) — https://www.youtube.com/watch?v=7uGdkTAid0M
 - 2026-12-09 — Seoul to Tokyo (Karina & Winter)  (édité le 2026-12-08) — https://www.youtube.com/watch?v=HsQyveub1Os — {{Time}}

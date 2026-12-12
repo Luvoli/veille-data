@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:13:17.375598+09:00",
+ "generated_at": "2026-12-12T20:49:22.774960+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -294,8 +294,8 @@
   {
    "date": "2026-12-26",
    "title": "[TV] ABC \"The Disney Parks Magical Christmas Day Parade\"",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.instagram.com/p/Dgxo5W4PrG5/"
    ],
