@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:31:44.057220+09:00",
+ "generated_at": "2026-12-12T12:13:17.375598+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -148,6 +148,15 @@
     "level": "major"
    },
    {
+    "title": "It's a really precious song to me 🎤🎶│ Happy Birthday GISELLE🌙 (2026 GISELLE B-day PARTY 'In MY Blood' & 'Love Riot' MV Behind)",
+    "start": "2026-12-11T22:00:00",
+    "color": "#fe7",
+    "id": "261211_02niJa",
+    "created_at": "2026-12-11T04:06:38.000Z",
+    "last_updated": "2026-12-11T04:06:38.000Z",
+    "level": "major"
+   },
+   {
     "title": "[TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
     "start": "2026-12-12",
     "color": "#f77",
@@ -271,6 +280,17 @@
   ]
  },
  "recent_changes": [
+  {
+   "date": "2026-12-11",
+   "title": "It's a really precious song to me 🎤🎶│ Happy Birthday GISELLE🌙 (2026 GISELLE B-day PARTY 'In MY Blood' & 'Love Riot' MV Behind)",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=R2-QXPJO0NY"
+   ],
+   "note": "",
+   "last_edited": "2026-12-11"
+  },
   {
    "date": "2026-12-26",
    "title": "[TV] ABC \"The Disney Parks Magical Christmas Day Parade\"",
