@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T10:57:04.742850+09:00",
+ "generated_at": "2026-12-13T18:35:47.267726+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -166,6 +166,15 @@
     "level": "major"
    },
    {
+    "title": "Tokyo to Seoul (Karina & Winter)",
+    "start": "2026-12-13T04:30:00",
+    "color": "#bff",
+    "id": "261213_Gs0BLw",
+    "created_at": "2026-12-12T17:43:48.000Z",
+    "last_updated": "2026-12-12T17:43:48.000Z",
+    "level": "minor"
+   },
+   {
     "title": "[TV] Music Station 'Xmas Special in 2026'",
     "start": "2026-12-25T16:30:00",
     "color": "#f77",
@@ -281,6 +290,17 @@
  },
  "recent_changes": [
   {
+   "date": "2026-12-13",
+   "title": "Tokyo to Seoul (Karina & Winter)",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://x.com/snowdrop_010101/status/2131837141206651053"
+   ],
+   "note": "{{Time))",
+   "last_edited": "2026-12-12"
+  },
+  {
    "date": "2026-12-12",
    "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
    "new": false,
@@ -294,8 +314,8 @@
   {
    "date": "2026-12-11",
    "title": "It's a really precious song to me 🎤🎶│ Happy Birthday GISELLE🌙 (2026 GISELLE B-day PARTY 'In MY Blood' & 'Love Riot' MV Behind)",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=R2-QXPJO0NY"
    ],
