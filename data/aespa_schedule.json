@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:49:22.774960+09:00",
+ "generated_at": "2026-12-13T10:57:04.742850+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -157,12 +157,12 @@
     "level": "major"
    },
    {
-    "title": "[TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
+    "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
     "start": "2026-12-12",
     "color": "#f77",
     "id": "261212_dYvEwE",
     "created_at": "2026-09-11T02:31:37.000Z",
-    "last_updated": "2026-09-11T02:31:37.000Z",
+    "last_updated": "2026-12-12T03:21:34.000Z",
     "level": "major"
    },
    {
@@ -281,6 +281,17 @@
  },
  "recent_changes": [
   {
+   "date": "2026-12-12",
+   "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
+   "new": false,
+   "updated": true,
+   "links": [
+    "https://www.instagram.com/p/DdJJbBmFJcL/"
+   ],
+   "note": "",
+   "last_edited": "2026-12-12"
+  },
+  {
    "date": "2026-12-11",
    "title": "It's a really precious song to me 🎤🎶│ Happy Birthday GISELLE🌙 (2026 GISELLE B-day PARTY 'In MY Blood' & 'Love Riot' MV Behind)",
    "new": true,
@@ -334,17 +345,6 @@
    ],
    "note": "{{Time}}",
    "last_edited": "2026-12-08"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Seoul to Tokyo (Giselle & Ningning)",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://www.youtube.com/watch?v=wssB0PiUw-U"
-   ],
-   "note": "{{Time}}",
-   "last_edited": "2026-12-06"
   }
  ]
 }
