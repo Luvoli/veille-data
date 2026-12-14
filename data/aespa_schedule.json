@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T10:46:33.931390+09:00",
+ "generated_at": "2026-12-14T18:57:24.500645+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -166,12 +166,21 @@
     "level": "major"
    },
    {
-    "title": "Tokyo to Seoul (Karina & Winter)",
+    "title": "airport (Tokyo to Seoul) (Karina & Winter)",
     "start": "2026-12-13T04:30:00",
     "color": "#bff",
     "id": "261213_Gs0BLw",
     "created_at": "2026-12-12T17:43:48.000Z",
-    "last_updated": "2026-12-12T17:43:48.000Z",
+    "last_updated": "2026-12-13T20:52:21.000Z",
+    "level": "minor"
+   },
+   {
+    "title": "airport (Tokyo to Seoul) (Ningning)",
+    "start": "2026-12-14T13:00:00",
+    "color": "#bff",
+    "id": "261214_k97oKx",
+    "created_at": "2026-12-13T20:57:21.000Z",
+    "last_updated": "2026-12-13T20:57:21.000Z",
     "level": "minor"
    },
    {
@@ -194,11 +203,11 @@
    },
    {
     "title": "[TV] MBC Gayo Daejejeon (MC Karina)",
-    "start": "2026-12-31",
+    "start": "2026-12-31T20:50:00",
     "color": "#f77",
     "id": "261231_75Pnvl",
     "created_at": "2026-11-22T16:52:33.000Z",
-    "last_updated": "2026-11-22T16:52:33.000Z",
+    "last_updated": "2026-12-13T20:52:40.000Z",
     "level": "major"
    }
   ],
@@ -290,21 +299,41 @@
  },
  "recent_changes": [
   {
+   "date": "2026-12-14",
+   "title": "airport (Tokyo to Seoul) (Ningning)",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=N0kYvzzTxaU"
+   ],
+   "note": "It's not confirmed she arrived from Tokyo.",
+   "last_edited": "2026-12-13"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "[TV] MBC Gayo Daejejeon (MC Karina)",
+   "new": false,
+   "updated": true,
+   "links": [],
+   "note": "",
+   "last_edited": "2026-12-13"
+  },
+  {
    "date": "2026-12-13",
-   "title": "Tokyo to Seoul (Karina & Winter)",
+   "title": "airport (Tokyo to Seoul) (Karina & Winter)",
    "new": true,
    "updated": true,
    "links": [
     "https://x.com/snowdrop_010101/status/2131837141206651053"
    ],
    "note": "{{Time))",
-   "last_edited": "2026-12-12"
+   "last_edited": "2026-12-13"
   },
   {
    "date": "2026-12-12",
    "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
    "new": false,
-   "updated": true,
+   "updated": false,
    "links": [
     "https://www.instagram.com/p/DdJJbBmFJcL/"
    ],

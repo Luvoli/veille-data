@@ -1,9 +1,11 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-14 10:46 (KST).
+Mis à jour le 2026-12-14 18:57 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
-- 2026-12-13 — Tokyo to Seoul (Karina & Winter) [nouveau] [modifié] (édité le 2026-12-12) — https://x.com/snowdrop_010101/status/2131837141206651053 — {{Time))
-- 2026-12-12 — 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN [modifié] (édité le 2026-12-12) — https://www.instagram.com/p/DdJJbBmFJcL/
+- 2026-12-14 — airport (Tokyo to Seoul) (Ningning) [nouveau] [modifié] (édité le 2026-12-13) — https://www.youtube.com/watch?v=N0kYvzzTxaU — It's not confirmed she arrived from Tokyo.
+- 2026-12-31 — [TV] MBC Gayo Daejejeon (MC Karina) [modifié] (édité le 2026-12-13) — pas de source
+- 2026-12-13 — airport (Tokyo to Seoul) (Karina & Winter) [nouveau] [modifié] (édité le 2026-12-13) — https://x.com/snowdrop_010101/status/2131837141206651053 — {{Time))
+- 2026-12-12 — 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN  (édité le 2026-12-12) — https://www.instagram.com/p/DdJJbBmFJcL/
 - 2026-12-11 — It's a really precious song to me 🎤🎶│ Happy Birthday GISELLE🌙 (2026 GISELLE B-day PARTY 'In MY Blood' & 'Love Riot' MV Behind)  (édité le 2026-12-11) — https://www.youtube.com/watch?v=R2-QXPJO0NY
 - 2026-12-26 — [TV] ABC "The Disney Parks Magical Christmas Day Parade"  (édité le 2026-12-10) — https://www.instagram.com/p/Dgxo5W4PrG5/
 - 2026-12-09 — [Weverse] live (Karina)  (édité le 2026-12-08) — https://weverse.io/aespa/live/4-244744958
@@ -27,10 +29,11 @@ Mis à jour le 2026-12-14 10:46 (KST).
 - 2026-12-10 — "KISS N TELL Happy Holiday Event" (Fansign) in Tokyo [ajouté 2026-11-12, modifié 2026-11-12]
 - 2026-12-11 22:00 — It's a really precious song to me 🎤🎶│ Happy Birthday GISELLE🌙 (2026 GISELLE B-day PARTY 'In MY Blood' & 'Love Riot' MV Behind) [ajouté 2026-12-11, modifié 2026-12-11]
 - 2026-12-12 — 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN [ajouté 2026-09-11, modifié 2026-12-12]
-- 2026-12-13 04:30 — Tokyo to Seoul (Karina & Winter) (mineur) [ajouté 2026-12-12, modifié 2026-12-12]
+- 2026-12-13 04:30 — airport (Tokyo to Seoul) (Karina & Winter) (mineur) [ajouté 2026-12-12, modifié 2026-12-13]
+- 2026-12-14 13:00 — airport (Tokyo to Seoul) (Ningning) (mineur) [ajouté 2026-12-13, modifié 2026-12-13]
 - 2026-12-25 16:30 — [TV] Music Station 'Xmas Special in 2026' [ajouté 2026-11-27, modifié 2026-11-27]
 - 2026-12-26 00:00 — [TV] ABC "The Disney Parks Magical Christmas Day Parade" [ajouté 2026-12-10, modifié 2026-12-10]
-- 2026-12-31 — [TV] MBC Gayo Daejejeon (MC Karina) [ajouté 2026-11-22, modifié 2026-11-22]
+- 2026-12-31 20:50 — [TV] MBC Gayo Daejejeon (MC Karina) [ajouté 2026-11-22, modifié 2026-12-13]
 
 ## 2027-01
 - 2027-01-15 — 2026-27 SYNK : COMPLæXITY TOUR @ Manchester [ajouté 2026-05-10, modifié 2026-05-10]
