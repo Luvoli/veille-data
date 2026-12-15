@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:33:03.958770+09:00",
+ "generated_at": "2026-12-16T00:59:32.783749+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -184,6 +184,15 @@
     "level": "minor"
    },
    {
+    "title": "Everyday Goddess (oligio x KARINA Campaign Film)",
+    "start": "2026-12-16T00:00:00",
+    "color": "#f77",
+    "id": "261216_X0sc8U",
+    "created_at": "2026-12-15T06:19:35.000Z",
+    "last_updated": "2026-12-15T06:19:35.000Z",
+    "level": "major"
+   },
+   {
     "title": "[TV] Music Station 'Xmas Special in 2026'",
     "start": "2026-12-25T16:30:00",
     "color": "#f77",
@@ -307,6 +316,17 @@
   ]
  },
  "recent_changes": [
+  {
+   "date": "2026-12-16",
+   "title": "Everyday Goddess (oligio x KARINA Campaign Film)",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=pXMPl0YFpLg"
+   ],
+   "note": "",
+   "last_edited": "2026-12-15"
+  },
   {
    "date": "2026-12-12",
    "title": "Filming for \"2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN\"",

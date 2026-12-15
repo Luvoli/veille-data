@@ -1,7 +1,8 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-15 16:33 (KST).
+Mis à jour le 2026-12-16 00:59 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
+- 2026-12-16 — Everyday Goddess (oligio x KARINA Campaign Film) [nouveau] [modifié] (édité le 2026-12-15) — https://www.youtube.com/watch?v=pXMPl0YFpLg
 - 2026-12-12 — Filming for "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN" [modifié] (édité le 2026-12-14) — https://www.instagram.com/p/DdJJbBmFJcL/
 - 2026-12-29 — [TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN [nouveau] [modifié] (édité le 2026-12-14) — https://x.com/hulu_japan/status/2132411523889082590
 - 2026-12-14 — airport (Tokyo to Seoul) (Ningning) [nouveau] [modifié] (édité le 2026-12-13) — https://www.youtube.com/watch?v=N0kYvzzTxaU — It's not confirmed she arrived from Tokyo.
@@ -31,6 +32,7 @@ Mis à jour le 2026-12-15 16:33 (KST).
 - 2026-12-12 19:00 — Filming for "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN" [ajouté 2026-09-11, modifié 2026-12-14]
 - 2026-12-13 04:30 — airport (Tokyo to Seoul) (Karina & Winter) (mineur) [ajouté 2026-12-12, modifié 2026-12-13]
 - 2026-12-14 13:00 — airport (Tokyo to Seoul) (Ningning) (mineur) [ajouté 2026-12-13, modifié 2026-12-13]
+- 2026-12-16 00:00 — Everyday Goddess (oligio x KARINA Campaign Film) [ajouté 2026-12-15, modifié 2026-12-15]
 - 2026-12-25 16:30 — [TV] Music Station 'Xmas Special in 2026' [ajouté 2026-11-27, modifié 2026-11-27]
 - 2026-12-26 00:00 — [TV] ABC "The Disney Parks Magical Christmas Day Parade" [ajouté 2026-12-10, modifié 2026-12-10]
 - 2026-12-29 — [TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN [ajouté 2026-12-14, modifié 2026-12-14]
