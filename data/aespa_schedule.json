@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:57:24.500645+09:00",
+ "generated_at": "2026-12-15T16:33:03.958770+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -157,12 +157,12 @@
     "level": "major"
    },
    {
-    "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-    "start": "2026-12-12",
+    "title": "Filming for \"2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN\"",
+    "start": "2026-12-12T19:00:00",
     "color": "#f77",
     "id": "261212_dYvEwE",
     "created_at": "2026-09-11T02:31:37.000Z",
-    "last_updated": "2026-12-12T03:21:34.000Z",
+    "last_updated": "2026-12-14T21:40:51.000Z",
     "level": "major"
    },
    {
@@ -199,6 +199,15 @@
     "id": "261226_7vzA1G",
     "created_at": "2026-12-10T08:27:53.000Z",
     "last_updated": "2026-12-10T08:27:53.000Z",
+    "level": "major"
+   },
+   {
+    "title": "[TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
+    "start": "2026-12-29",
+    "color": "#f77",
+    "id": "261229_468eKY",
+    "created_at": "2026-12-14T21:40:07.000Z",
+    "last_updated": "2026-12-14T21:40:07.000Z",
     "level": "major"
    },
    {
@@ -299,6 +308,28 @@
  },
  "recent_changes": [
   {
+   "date": "2026-12-12",
+   "title": "Filming for \"2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN\"",
+   "new": false,
+   "updated": true,
+   "links": [
+    "https://www.instagram.com/p/DdJJbBmFJcL/"
+   ],
+   "note": "",
+   "last_edited": "2026-12-14"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "[TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://x.com/hulu_japan/status/2132411523889082590"
+   ],
+   "note": "",
+   "last_edited": "2026-12-14"
+  },
+  {
    "date": "2026-12-14",
    "title": "airport (Tokyo to Seoul) (Ningning)",
    "new": true,
@@ -321,24 +352,13 @@
   {
    "date": "2026-12-13",
    "title": "airport (Tokyo to Seoul) (Karina & Winter)",
-   "new": true,
+   "new": false,
    "updated": true,
    "links": [
     "https://x.com/snowdrop_010101/status/2131837141206651053"
    ],
    "note": "{{Time))",
    "last_edited": "2026-12-13"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://www.instagram.com/p/DdJJbBmFJcL/"
-   ],
-   "note": "",
-   "last_edited": "2026-12-12"
   },
   {
    "date": "2026-12-11",
@@ -361,17 +381,6 @@
    ],
    "note": "",
    "last_edited": "2026-12-10"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "[Weverse] live (Karina)",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://weverse.io/aespa/live/4-244744958"
-   ],
-   "note": "",
-   "last_edited": "2026-12-08"
   }
  ]
 }
