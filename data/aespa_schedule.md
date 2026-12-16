@@ -1,5 +1,5 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-16 18:47 (KST).
+Mis à jour le 2026-12-17 04:52 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-16 — Everyday Goddess (oligio x KARINA Campaign Film) [nouveau] [modifié] (édité le 2026-12-15) — https://www.youtube.com/watch?v=pXMPl0YFpLg
