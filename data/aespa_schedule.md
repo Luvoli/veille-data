@@ -1,15 +1,14 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-16 00:59 (KST).
+Mis à jour le 2026-12-16 13:43 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-16 — Everyday Goddess (oligio x KARINA Campaign Film) [nouveau] [modifié] (édité le 2026-12-15) — https://www.youtube.com/watch?v=pXMPl0YFpLg
 - 2026-12-12 — Filming for "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN" [modifié] (édité le 2026-12-14) — https://www.instagram.com/p/DdJJbBmFJcL/
 - 2026-12-29 — [TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN [nouveau] [modifié] (édité le 2026-12-14) — https://x.com/hulu_japan/status/2132411523889082590
-- 2026-12-14 — airport (Tokyo to Seoul) (Ningning) [nouveau] [modifié] (édité le 2026-12-13) — https://www.youtube.com/watch?v=N0kYvzzTxaU — It's not confirmed she arrived from Tokyo.
-- 2026-12-31 — [TV] MBC Gayo Daejejeon (MC Karina) [modifié] (édité le 2026-12-13) — pas de source
-- 2026-12-13 — airport (Tokyo to Seoul) (Karina & Winter) [modifié] (édité le 2026-12-13) — https://x.com/snowdrop_010101/status/2131837141206651053 — {{Time))
+- 2026-12-14 — airport (Tokyo to Seoul) (Ningning)  (édité le 2026-12-13) — https://www.youtube.com/watch?v=N0kYvzzTxaU — It's not confirmed she arrived from Tokyo.
+- 2026-12-31 — [TV] MBC Gayo Daejejeon (MC Karina)  (édité le 2026-12-13) — pas de source
+- 2026-12-13 — airport (Tokyo to Seoul) (Karina & Winter)  (édité le 2026-12-13) — https://x.com/snowdrop_010101/status/2131837141206651053 — {{Time))
 - 2026-12-11 — It's a really precious song to me 🎤🎶│ Happy Birthday GISELLE🌙 (2026 GISELLE B-day PARTY 'In MY Blood' & 'Love Riot' MV Behind)  (édité le 2026-12-11) — https://www.youtube.com/watch?v=R2-QXPJO0NY
-- 2026-12-26 — [TV] ABC "The Disney Parks Magical Christmas Day Parade"  (édité le 2026-12-10) — https://www.instagram.com/p/Dgxo5W4PrG5/
 
 ## 2026-12
 - 2026-12-01 10:00 — [TV] ABC "The Wonderful World of Disney: Holiday Spectacular" [ajouté 2026-11-19, modifié 2026-11-26]

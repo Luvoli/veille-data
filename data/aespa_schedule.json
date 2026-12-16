@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:59:32.783749+09:00",
+ "generated_at": "2026-12-16T13:43:03.106364+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -352,8 +352,8 @@
   {
    "date": "2026-12-14",
    "title": "airport (Tokyo to Seoul) (Ningning)",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=N0kYvzzTxaU"
    ],
@@ -364,7 +364,7 @@
    "date": "2026-12-31",
    "title": "[TV] MBC Gayo Daejejeon (MC Karina)",
    "new": false,
-   "updated": true,
+   "updated": false,
    "links": [],
    "note": "",
    "last_edited": "2026-12-13"
@@ -373,7 +373,7 @@
    "date": "2026-12-13",
    "title": "airport (Tokyo to Seoul) (Karina & Winter)",
    "new": false,
-   "updated": true,
+   "updated": false,
    "links": [
     "https://x.com/snowdrop_010101/status/2131837141206651053"
    ],
@@ -390,17 +390,6 @@
    ],
    "note": "",
    "last_edited": "2026-12-11"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "[TV] ABC \"The Disney Parks Magical Christmas Day Parade\"",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://www.instagram.com/p/Dgxo5W4PrG5/"
-   ],
-   "note": "",
-   "last_edited": "2026-12-10"
   }
  ]
 }
