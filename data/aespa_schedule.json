@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:52:44.577904+09:00",
+ "generated_at": "2026-12-17T11:16:05.760221+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -331,7 +331,7 @@
    "date": "2026-12-12",
    "title": "Filming for \"2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN\"",
    "new": false,
-   "updated": true,
+   "updated": false,
    "links": [
     "https://www.instagram.com/p/DdJJbBmFJcL/"
    ],
@@ -341,8 +341,8 @@
   {
    "date": "2026-12-29",
    "title": "[TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://x.com/hulu_japan/status/2132411523889082590"
    ],
@@ -379,17 +379,6 @@
    ],
    "note": "{{Time))",
    "last_edited": "2026-12-13"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "It's a really precious song to me 🎤🎶│ Happy Birthday GISELLE🌙 (2026 GISELLE B-day PARTY 'In MY Blood' & 'Love Riot' MV Behind)",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://www.youtube.com/watch?v=R2-QXPJO0NY"
-   ],
-   "note": "",
-   "last_edited": "2026-12-11"
   }
  ]
 }
