@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:16:05.760221+09:00",
+ "generated_at": "2026-12-18T01:27:12.587701+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -193,6 +193,15 @@
     "level": "major"
    },
    {
+    "title": "Santa Baby + Jingle Bell Rock @ 2026 FAN MEETING \"MY, ae Missed You\"",
+    "start": "2026-12-17T20:00:00",
+    "color": "#bff",
+    "id": "261217_2Z5PZ0",
+    "created_at": "2026-12-17T05:32:14.000Z",
+    "last_updated": "2026-12-17T05:32:56.000Z",
+    "level": "major"
+   },
+   {
     "title": "[TV] Music Station 'Xmas Special in 2026'",
     "start": "2026-12-25T16:30:00",
     "color": "#f77",
@@ -317,10 +326,21 @@
  },
  "recent_changes": [
   {
-   "date": "2026-12-16",
-   "title": "Everyday Goddess (oligio x KARINA Campaign Film)",
+   "date": "2026-12-17",
+   "title": "Santa Baby + Jingle Bell Rock @ 2026 FAN MEETING \"MY, ae Missed You\"",
    "new": true,
    "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=ULpl_xBEBu0"
+   ],
+   "note": "[Jingle Bell Rock](https://www.youtube.com/watch?v=p0AdNrnXwfg)",
+   "last_edited": "2026-12-17"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Everyday Goddess (oligio x KARINA Campaign Film)",
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=pXMPl0YFpLg"
    ],
