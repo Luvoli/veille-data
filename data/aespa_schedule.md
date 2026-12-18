@@ -1,5 +1,5 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-18 01:27 (KST).
+Mis à jour le 2026-12-18 10:25 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-17 — Santa Baby + Jingle Bell Rock @ 2026 FAN MEETING "MY, ae Missed You" [nouveau] [modifié] (édité le 2026-12-17) — https://www.youtube.com/watch?v=ULpl_xBEBu0 — [Jingle Bell Rock](https://www.youtube.com/watch?v=p0AdNrnXwfg)
