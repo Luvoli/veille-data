@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:25:50.954012+09:00",
+ "generated_at": "2026-12-19T01:10:07.289162+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -202,6 +202,15 @@
     "level": "major"
    },
    {
+    "title": "[Instagram] live (Giselle)",
+    "start": "2026-12-18T17:50:00",
+    "color": "#fe7",
+    "id": "261218_5m12yX",
+    "created_at": "2026-12-18T00:21:56.000Z",
+    "last_updated": "2026-12-18T00:21:56.000Z",
+    "level": "major"
+   },
+   {
     "title": "[TV] Music Station 'Xmas Special in 2026'",
     "start": "2026-12-25T16:30:00",
     "color": "#f77",
@@ -325,6 +334,17 @@
   ]
  },
  "recent_changes": [
+  {
+   "date": "2026-12-18",
+   "title": "[Instagram] live (Giselle)",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=LuIc_xbsE38"
+   ],
+   "note": "{{Time}}",
+   "last_edited": "2026-12-18"
+  },
   {
    "date": "2026-12-17",
    "title": "Santa Baby + Jingle Bell Rock @ 2026 FAN MEETING \"MY, ae Missed You\"",
