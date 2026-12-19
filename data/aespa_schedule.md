@@ -1,9 +1,10 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-19 10:11 (KST).
+Mis à jour le 2026-12-20 00:26 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
+- 2026-12-19 — [ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind) [nouveau] [modifié] (édité le 2026-12-19) — https://www.youtube.com/watch?v=NBwzGico1R8
 - 2026-12-18 — [Instagram] live (Giselle) [nouveau] [modifié] (édité le 2026-12-18) — https://www.youtube.com/watch?v=LuIc_xbsE38 — {{Time}}
-- 2026-12-17 — Santa Baby + Jingle Bell Rock @ 2026 FAN MEETING "MY, ae Missed You" [nouveau] [modifié] (édité le 2026-12-17) — https://www.youtube.com/watch?v=ULpl_xBEBu0 — [Jingle Bell Rock](https://www.youtube.com/watch?v=p0AdNrnXwfg)
+- 2026-12-17 — Santa Baby + Jingle Bell Rock @ 2026 FAN MEETING "MY, ae Missed You"  (édité le 2026-12-17) — https://www.youtube.com/watch?v=ULpl_xBEBu0 — [Jingle Bell Rock](https://www.youtube.com/watch?v=p0AdNrnXwfg)
 - 2026-12-16 — Everyday Goddess (oligio x KARINA Campaign Film)  (édité le 2026-12-15) — https://www.youtube.com/watch?v=pXMPl0YFpLg
 - 2026-12-12 — Filming for "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN"  (édité le 2026-12-14) — https://www.instagram.com/p/DdJJbBmFJcL/
 - 2026-12-29 — [TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN  (édité le 2026-12-14) — https://x.com/hulu_japan/status/2132411523889082590
@@ -35,6 +36,7 @@ Mis à jour le 2026-12-19 10:11 (KST).
 - 2026-12-16 00:00 — Everyday Goddess (oligio x KARINA Campaign Film) [ajouté 2026-12-15, modifié 2026-12-15]
 - 2026-12-17 20:00 — Santa Baby + Jingle Bell Rock @ 2026 FAN MEETING "MY, ae Missed You" [ajouté 2026-12-17, modifié 2026-12-17]
 - 2026-12-18 17:50 — [Instagram] live (Giselle) [ajouté 2026-12-18, modifié 2026-12-18]
+- 2026-12-19 22:00 — [ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind) [ajouté 2026-12-19, modifié 2026-12-19]
 - 2026-12-25 16:30 — [TV] Music Station 'Xmas Special in 2026' [ajouté 2026-11-27, modifié 2026-11-27]
 - 2026-12-26 00:00 — [TV] ABC "The Disney Parks Magical Christmas Day Parade" [ajouté 2026-12-10, modifié 2026-12-10]
 - 2026-12-29 — [TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN [ajouté 2026-12-14, modifié 2026-12-14]

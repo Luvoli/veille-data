@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:11:46.536977+09:00",
+ "generated_at": "2026-12-20T00:26:31.652100+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -211,6 +211,15 @@
     "level": "major"
    },
    {
+    "title": "[ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind)",
+    "start": "2026-12-19T22:00:00",
+    "color": "#fe7",
+    "id": "261219_Sz2LBK",
+    "created_at": "2026-12-19T05:09:09.000Z",
+    "last_updated": "2026-12-19T05:09:09.000Z",
+    "level": "major"
+   },
+   {
     "title": "[TV] Music Station 'Xmas Special in 2026'",
     "start": "2026-12-25T16:30:00",
     "color": "#f77",
@@ -335,6 +344,17 @@
  },
  "recent_changes": [
   {
+   "date": "2026-12-19",
+   "title": "[ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind)",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=NBwzGico1R8"
+   ],
+   "note": "",
+   "last_edited": "2026-12-19"
+  },
+  {
    "date": "2026-12-18",
    "title": "[Instagram] live (Giselle)",
    "new": true,
@@ -348,8 +368,8 @@
   {
    "date": "2026-12-17",
    "title": "Santa Baby + Jingle Bell Rock @ 2026 FAN MEETING \"MY, ae Missed You\"",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=ULpl_xBEBu0"
    ],
