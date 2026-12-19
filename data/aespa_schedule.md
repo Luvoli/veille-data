@@ -1,5 +1,5 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-19 01:10 (KST).
+Mis à jour le 2026-12-19 10:11 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-18 — [Instagram] live (Giselle) [nouveau] [modifié] (édité le 2026-12-18) — https://www.youtube.com/watch?v=LuIc_xbsE38 — {{Time}}
