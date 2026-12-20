@@ -1,5 +1,5 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-20 09:49 (KST).
+Mis à jour le 2026-12-21 00:38 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-19 — [ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind) [nouveau] [modifié] (édité le 2026-12-19) — https://www.youtube.com/watch?v=NBwzGico1R8
