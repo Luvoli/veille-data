@@ -1,16 +1,13 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-20 00:26 (KST).
+Mis à jour le 2026-12-20 09:49 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-19 — [ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind) [nouveau] [modifié] (édité le 2026-12-19) — https://www.youtube.com/watch?v=NBwzGico1R8
-- 2026-12-18 — [Instagram] live (Giselle) [nouveau] [modifié] (édité le 2026-12-18) — https://www.youtube.com/watch?v=LuIc_xbsE38 — {{Time}}
+- 2026-12-18 — [Instagram] live (Giselle)  (édité le 2026-12-18) — https://www.youtube.com/watch?v=LuIc_xbsE38 — {{Time}}
 - 2026-12-17 — Santa Baby + Jingle Bell Rock @ 2026 FAN MEETING "MY, ae Missed You"  (édité le 2026-12-17) — https://www.youtube.com/watch?v=ULpl_xBEBu0 — [Jingle Bell Rock](https://www.youtube.com/watch?v=p0AdNrnXwfg)
 - 2026-12-16 — Everyday Goddess (oligio x KARINA Campaign Film)  (édité le 2026-12-15) — https://www.youtube.com/watch?v=pXMPl0YFpLg
 - 2026-12-12 — Filming for "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN"  (édité le 2026-12-14) — https://www.instagram.com/p/DdJJbBmFJcL/
 - 2026-12-29 — [TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN  (édité le 2026-12-14) — https://x.com/hulu_japan/status/2132411523889082590
-- 2026-12-14 — airport (Tokyo to Seoul) (Ningning)  (édité le 2026-12-13) — https://www.youtube.com/watch?v=N0kYvzzTxaU — It's not confirmed she arrived from Tokyo.
-- 2026-12-31 — [TV] MBC Gayo Daejejeon (MC Karina)  (édité le 2026-12-13) — pas de source
-- 2026-12-13 — airport (Tokyo to Seoul) (Karina & Winter)  (édité le 2026-12-13) — https://x.com/snowdrop_010101/status/2131837141206651053 — {{Time))
 
 ## 2026-12
 - 2026-12-01 10:00 — [TV] ABC "The Wonderful World of Disney: Holiday Spectacular" [ajouté 2026-11-19, modifié 2026-11-26]

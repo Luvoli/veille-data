@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:26:31.652100+09:00",
+ "generated_at": "2026-12-20T09:49:35.438540+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -357,8 +357,8 @@
   {
    "date": "2026-12-18",
    "title": "[Instagram] live (Giselle)",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=LuIc_xbsE38"
    ],
@@ -408,37 +408,6 @@
    ],
    "note": "",
    "last_edited": "2026-12-14"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "airport (Tokyo to Seoul) (Ningning)",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://www.youtube.com/watch?v=N0kYvzzTxaU"
-   ],
-   "note": "It's not confirmed she arrived from Tokyo.",
-   "last_edited": "2026-12-13"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "[TV] MBC Gayo Daejejeon (MC Karina)",
-   "new": false,
-   "updated": false,
-   "links": [],
-   "note": "",
-   "last_edited": "2026-12-13"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "airport (Tokyo to Seoul) (Karina & Winter)",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://x.com/snowdrop_010101/status/2131837141206651053"
-   ],
-   "note": "{{Time))",
-   "last_edited": "2026-12-13"
   }
  ]
 }
