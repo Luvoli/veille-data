@@ -1,8 +1,8 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-21 10:09 (KST).
+Mis à jour le 2026-12-22 04:46 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
-- 2026-12-19 — [ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind) [nouveau] [modifié] (édité le 2026-12-19) — https://www.youtube.com/watch?v=NBwzGico1R8
+- 2026-12-19 — [ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind)  (édité le 2026-12-19) — https://www.youtube.com/watch?v=NBwzGico1R8
 - 2026-12-18 — [Instagram] live (Giselle)  (édité le 2026-12-18) — https://www.youtube.com/watch?v=LuIc_xbsE38 — {{Time}}
 - 2026-12-17 — Santa Baby + Jingle Bell Rock @ 2026 FAN MEETING "MY, ae Missed You"  (édité le 2026-12-17) — https://www.youtube.com/watch?v=ULpl_xBEBu0 — [Jingle Bell Rock](https://www.youtube.com/watch?v=p0AdNrnXwfg)
 
