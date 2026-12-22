@@ -1,7 +1,9 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-22 12:15 (KST).
+Mis à jour le 2026-12-23 02:29 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
+- 2026-12-22 — John Park meets both aespa and the Avengers [nouveau] [modifié] (édité le 2026-12-22) — https://www.youtube.com/watch?v=jIMU7qc_i6k
+- 2026-12-30 — Pre-recording "MBC Gayo Daejejeon" [nouveau] [modifié] (édité le 2026-12-21) — https://weverse.io/aespa/notice/42028
 - 2026-12-19 — [ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind)  (édité le 2026-12-19) — https://www.youtube.com/watch?v=NBwzGico1R8
 - 2026-12-18 — [Instagram] live (Giselle)  (édité le 2026-12-18) — https://www.youtube.com/watch?v=LuIc_xbsE38 — {{Time}}
 - 2026-12-17 — Santa Baby + Jingle Bell Rock @ 2026 FAN MEETING "MY, ae Missed You"  (édité le 2026-12-17) — https://www.youtube.com/watch?v=ULpl_xBEBu0 — [Jingle Bell Rock](https://www.youtube.com/watch?v=p0AdNrnXwfg)
@@ -31,9 +33,11 @@ Mis à jour le 2026-12-22 12:15 (KST).
 - 2026-12-17 20:00 — Santa Baby + Jingle Bell Rock @ 2026 FAN MEETING "MY, ae Missed You" [ajouté 2026-12-17, modifié 2026-12-17]
 - 2026-12-18 17:50 — [Instagram] live (Giselle) [ajouté 2026-12-18, modifié 2026-12-18]
 - 2026-12-19 22:00 — [ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind) [ajouté 2026-12-19, modifié 2026-12-19]
+- 2026-12-22 17:00 — John Park meets both aespa and the Avengers [ajouté 2026-12-22, modifié 2026-12-22]
 - 2026-12-25 16:30 — [TV] Music Station 'Xmas Special in 2026' [ajouté 2026-11-27, modifié 2026-11-27]
 - 2026-12-26 00:00 — [TV] ABC "The Disney Parks Magical Christmas Day Parade" [ajouté 2026-12-10, modifié 2026-12-10]
 - 2026-12-29 — [TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN [ajouté 2026-12-14, modifié 2026-12-14]
+- 2026-12-30 16:30 — Pre-recording "MBC Gayo Daejejeon" [ajouté 2026-12-21, modifié 2026-12-21]
 - 2026-12-31 20:50 — [TV] MBC Gayo Daejejeon (MC Karina) [ajouté 2026-11-22, modifié 2026-12-13]
 
 ## 2027-01
