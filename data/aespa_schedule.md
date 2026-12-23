@@ -1,7 +1,9 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-23 11:09 (KST).
+Mis à jour le 2026-12-24 02:11 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
+- 2026-12-23 — KISS N TELL (English Ver.) (Special Video) @ 2026 FAN MEETING "MY, ae Missed You" [nouveau] [modifié] (édité le 2026-12-23) — https://www.youtube.com/watch?v=C27BIusbHNk
+- 2026-12-23 — 261223 aespa - [ae:scenes] Clocking in across KWANGYA to the Wilderness💦 (Frenz Eyedrops Behind) [nouveau] [modifié] (édité le 2026-12-23) — https://www.youtube.com/watch?v=VYETnP1Kh44
 - 2026-12-22 — 2026 MBC Gayo Daejejeon (MC Karina Teaser) [nouveau] [modifié] (édité le 2026-12-22) — https://www.youtube.com/watch?v=bTbpXTCas40
 - 2026-12-22 — John Park meets both aespa and the Avengers [nouveau] [modifié] (édité le 2026-12-22) — https://www.youtube.com/watch?v=jIMU7qc_i6k
 - 2026-12-30 — Pre-recording "MBC Gayo Daejejeon" [nouveau] [modifié] (édité le 2026-12-21) — https://weverse.io/aespa/notice/42028
@@ -35,6 +37,8 @@ Mis à jour le 2026-12-23 11:09 (KST).
 - 2026-12-19 22:00 — [ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind) [ajouté 2026-12-19, modifié 2026-12-19]
 - 2026-12-22 17:00 — John Park meets both aespa and the Avengers [ajouté 2026-12-22, modifié 2026-12-22]
 - 2026-12-22 18:00 — 2026 MBC Gayo Daejejeon (MC Karina Teaser) [ajouté 2026-12-22, modifié 2026-12-22]
+- 2026-12-23 20:00 — KISS N TELL (English Ver.) (Special Video) @ 2026 FAN MEETING "MY, ae Missed You" [ajouté 2026-12-23, modifié 2026-12-23]
+- 2026-12-23 22:00 — 261223 aespa - [ae:scenes] Clocking in across KWANGYA to the Wilderness💦 (Frenz Eyedrops Behind) [ajouté 2026-12-23, modifié 2026-12-23]
 - 2026-12-25 16:30 — [TV] Music Station 'Xmas Special in 2026' [ajouté 2026-11-27, modifié 2026-11-27]
 - 2026-12-26 00:00 — [TV] ABC "The Disney Parks Magical Christmas Day Parade" [ajouté 2026-12-10, modifié 2026-12-10]
 - 2026-12-29 — [TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN [ajouté 2026-12-14, modifié 2026-12-14]
