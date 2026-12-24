@@ -1,14 +1,13 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-24 02:11 (KST).
+Mis à jour le 2026-12-24 11:27 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-23 — KISS N TELL (English Ver.) (Special Video) @ 2026 FAN MEETING "MY, ae Missed You" [nouveau] [modifié] (édité le 2026-12-23) — https://www.youtube.com/watch?v=C27BIusbHNk
 - 2026-12-23 — 261223 aespa - [ae:scenes] Clocking in across KWANGYA to the Wilderness💦 (Frenz Eyedrops Behind) [nouveau] [modifié] (édité le 2026-12-23) — https://www.youtube.com/watch?v=VYETnP1Kh44
 - 2026-12-22 — 2026 MBC Gayo Daejejeon (MC Karina Teaser) [nouveau] [modifié] (édité le 2026-12-22) — https://www.youtube.com/watch?v=bTbpXTCas40
-- 2026-12-22 — John Park meets both aespa and the Avengers [nouveau] [modifié] (édité le 2026-12-22) — https://www.youtube.com/watch?v=jIMU7qc_i6k
-- 2026-12-30 — Pre-recording "MBC Gayo Daejejeon" [nouveau] [modifié] (édité le 2026-12-21) — https://weverse.io/aespa/notice/42028
+- 2026-12-22 — John Park meets both aespa and the Avengers  (édité le 2026-12-22) — https://www.youtube.com/watch?v=jIMU7qc_i6k
+- 2026-12-30 — Pre-recording "MBC Gayo Daejejeon"  (édité le 2026-12-21) — https://weverse.io/aespa/notice/42028
 - 2026-12-19 — [ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind)  (édité le 2026-12-19) — https://www.youtube.com/watch?v=NBwzGico1R8
-- 2026-12-18 — [Instagram] live (Giselle)  (édité le 2026-12-18) — https://www.youtube.com/watch?v=LuIc_xbsE38 — {{Time}}
 
 ## 2026-12
 - 2026-12-01 10:00 — [TV] ABC "The Wonderful World of Disney: Holiday Spectacular" [ajouté 2026-11-19, modifié 2026-11-26]
