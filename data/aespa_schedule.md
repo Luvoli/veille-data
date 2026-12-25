@@ -1,13 +1,15 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-24 11:27 (KST).
+Mis à jour le 2026-12-25 11:26 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
+- 2026-12-24 — In Search of a Delicious Year-End with aespa🎄 [nouveau] [modifié] (édité le 2026-12-24) — https://www.youtube.com/watch?v=zwRu4x69iXY
+- 2026-12-23 — WINTER x GQ KOREA x Cartier (Cover Story) [nouveau] [modifié] (édité le 2026-12-23) — https://www.youtube.com/watch?v=gDZeGqYVONo
+- 2026-12-24 — airport (Seoul to Tokyo) [nouveau] [modifié] (édité le 2026-12-23) — https://www.youtube.com/watch?v=Ud-a2ex_m60
 - 2026-12-23 — KISS N TELL (English Ver.) (Special Video) @ 2026 FAN MEETING "MY, ae Missed You" [nouveau] [modifié] (édité le 2026-12-23) — https://www.youtube.com/watch?v=C27BIusbHNk
 - 2026-12-23 — 261223 aespa - [ae:scenes] Clocking in across KWANGYA to the Wilderness💦 (Frenz Eyedrops Behind) [nouveau] [modifié] (édité le 2026-12-23) — https://www.youtube.com/watch?v=VYETnP1Kh44
-- 2026-12-22 — 2026 MBC Gayo Daejejeon (MC Karina Teaser) [nouveau] [modifié] (édité le 2026-12-22) — https://www.youtube.com/watch?v=bTbpXTCas40
+- 2026-12-22 — 2026 MBC Gayo Daejejeon (MC Karina Teaser)  (édité le 2026-12-22) — https://www.youtube.com/watch?v=bTbpXTCas40
 - 2026-12-22 — John Park meets both aespa and the Avengers  (édité le 2026-12-22) — https://www.youtube.com/watch?v=jIMU7qc_i6k
 - 2026-12-30 — Pre-recording "MBC Gayo Daejejeon"  (édité le 2026-12-21) — https://weverse.io/aespa/notice/42028
-- 2026-12-19 — [ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind)  (édité le 2026-12-19) — https://www.youtube.com/watch?v=NBwzGico1R8
 
 ## 2026-12
 - 2026-12-01 10:00 — [TV] ABC "The Wonderful World of Disney: Holiday Spectacular" [ajouté 2026-11-19, modifié 2026-11-26]
@@ -37,7 +39,10 @@ Mis à jour le 2026-12-24 11:27 (KST).
 - 2026-12-22 17:00 — John Park meets both aespa and the Avengers [ajouté 2026-12-22, modifié 2026-12-22]
 - 2026-12-22 18:00 — 2026 MBC Gayo Daejejeon (MC Karina Teaser) [ajouté 2026-12-22, modifié 2026-12-22]
 - 2026-12-23 20:00 — KISS N TELL (English Ver.) (Special Video) @ 2026 FAN MEETING "MY, ae Missed You" [ajouté 2026-12-23, modifié 2026-12-23]
+- 2026-12-23 20:00 — WINTER x GQ KOREA x Cartier (Cover Story) [ajouté 2026-12-23, modifié 2026-12-23]
 - 2026-12-23 22:00 — 261223 aespa - [ae:scenes] Clocking in across KWANGYA to the Wilderness💦 (Frenz Eyedrops Behind) [ajouté 2026-12-23, modifié 2026-12-23]
+- 2026-12-24 14:30 — airport (Seoul to Tokyo) (mineur) [ajouté 2026-12-23, modifié 2026-12-23]
+- 2026-12-24 22:00 — In Search of a Delicious Year-End with aespa🎄 [ajouté 2026-12-24, modifié 2026-12-24]
 - 2026-12-25 16:30 — [TV] Music Station 'Xmas Special in 2026' [ajouté 2026-11-27, modifié 2026-11-27]
 - 2026-12-26 00:00 — [TV] ABC "The Disney Parks Magical Christmas Day Parade" [ajouté 2026-12-10, modifié 2026-12-10]
 - 2026-12-29 — [TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN [ajouté 2026-12-14, modifié 2026-12-14]

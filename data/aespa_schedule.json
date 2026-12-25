@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:27:01.871480+09:00",
+ "generated_at": "2026-12-25T11:26:41.037973+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -247,12 +247,39 @@
     "level": "major"
    },
    {
+    "title": "WINTER x GQ KOREA x Cartier (Cover Story)",
+    "start": "2026-12-23T20:00:00",
+    "color": "#fe7",
+    "id": "261223_4I38og",
+    "created_at": "2026-12-23T21:53:32.000Z",
+    "last_updated": "2026-12-23T21:53:32.000Z",
+    "level": "major"
+   },
+   {
     "title": "261223 aespa - [ae:scenes] Clocking in across KWANGYA to the Wilderness💦 (Frenz Eyedrops Behind)",
     "start": "2026-12-23T22:00:00",
     "color": "#fe7",
     "id": "261223_fSVdWt",
     "created_at": "2026-12-23T04:02:49.000Z",
     "last_updated": "2026-12-23T04:02:49.000Z",
+    "level": "major"
+   },
+   {
+    "title": "airport (Seoul to Tokyo)",
+    "start": "2026-12-24T14:30:00",
+    "color": "#bff",
+    "id": "261224_Pm7qGD",
+    "created_at": "2026-12-23T21:52:15.000Z",
+    "last_updated": "2026-12-23T21:52:15.000Z",
+    "level": "minor"
+   },
+   {
+    "title": "In Search of a Delicious Year-End with aespa🎄",
+    "start": "2026-12-24T22:00:00",
+    "color": "#fe7",
+    "id": "261224_7V3670",
+    "created_at": "2026-12-24T04:03:26.000Z",
+    "last_updated": "2026-12-24T04:03:26.000Z",
     "level": "major"
    },
    {
@@ -389,6 +416,39 @@
  },
  "recent_changes": [
   {
+   "date": "2026-12-24",
+   "title": "In Search of a Delicious Year-End with aespa🎄",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=zwRu4x69iXY"
+   ],
+   "note": "",
+   "last_edited": "2026-12-24"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "WINTER x GQ KOREA x Cartier (Cover Story)",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=gDZeGqYVONo"
+   ],
+   "note": "",
+   "last_edited": "2026-12-23"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "airport (Seoul to Tokyo)",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=Ud-a2ex_m60"
+   ],
+   "note": "",
+   "last_edited": "2026-12-23"
+  },
+  {
    "date": "2026-12-23",
    "title": "KISS N TELL (English Ver.) (Special Video) @ 2026 FAN MEETING \"MY, ae Missed You\"",
    "new": true,
@@ -413,8 +473,8 @@
   {
    "date": "2026-12-22",
    "title": "2026 MBC Gayo Daejejeon (MC Karina Teaser)",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=bTbpXTCas40"
    ],
@@ -442,17 +502,6 @@
    ],
    "note": "",
    "last_edited": "2026-12-21"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "[ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind)",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://www.youtube.com/watch?v=NBwzGico1R8"
-   ],
-   "note": "",
-   "last_edited": "2026-12-19"
   }
  ]
 }
