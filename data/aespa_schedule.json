@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:26:41.037973+09:00",
+ "generated_at": "2026-12-26T02:11:39.984759+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -292,6 +292,24 @@
     "level": "major"
    },
    {
+    "title": "Let's stay together for a long time💜 (aespa Fan Meeting Behind)",
+    "start": "2026-12-25T22:00:00",
+    "color": "#fe7",
+    "id": "261225_17RJ6U",
+    "created_at": "2026-12-25T04:02:37.000Z",
+    "last_updated": "2026-12-25T04:02:37.000Z",
+    "level": "major"
+   },
+   {
+    "title": "[Weverse] live: Merry Christmas (Karina)",
+    "start": "2026-12-25T22:04:00",
+    "color": "#fe7",
+    "id": "261225_BeGyIp",
+    "created_at": "2026-12-25T04:07:24.000Z",
+    "last_updated": "2026-12-25T04:07:24.000Z",
+    "level": "major"
+   },
+   {
     "title": "[TV] ABC \"The Disney Parks Magical Christmas Day Parade\"",
     "start": "2026-12-26T00:00:00",
     "color": "#f77",
@@ -416,6 +434,28 @@
  },
  "recent_changes": [
   {
+   "date": "2026-12-25",
+   "title": "[Weverse] live: Merry Christmas (Karina)",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://weverse.io/aespa/live/1-182280518"
+   ],
+   "note": "",
+   "last_edited": "2026-12-25"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Let's stay together for a long time💜 (aespa Fan Meeting Behind)",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=HkctMWTgT5Q"
+   ],
+   "note": "",
+   "last_edited": "2026-12-25"
+  },
+  {
    "date": "2026-12-24",
    "title": "In Search of a Delicious Year-End with aespa🎄",
    "new": true,
@@ -451,8 +491,8 @@
   {
    "date": "2026-12-23",
    "title": "KISS N TELL (English Ver.) (Special Video) @ 2026 FAN MEETING \"MY, ae Missed You\"",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=C27BIusbHNk"
    ],
@@ -462,8 +502,8 @@
   {
    "date": "2026-12-23",
    "title": "261223 aespa - [ae:scenes] Clocking in across KWANGYA to the Wilderness💦 (Frenz Eyedrops Behind)",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=VYETnP1Kh44"
    ],
