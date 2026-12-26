@@ -1,5 +1,5 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-26 22:16 (KST).
+Mis à jour le 2026-12-27 01:15 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-26 — Bibbidi-Bobbidi-Boo~🧙🏻❄️(Disney Holiday Special Behind) [nouveau] [modifié] (édité le 2026-12-26) — https://www.youtube.com/watch?v=PdTQL3kQKcg
