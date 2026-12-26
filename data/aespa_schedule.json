@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:14:27.869552+09:00",
+ "generated_at": "2026-12-26T22:16:38.436595+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -319,6 +319,24 @@
     "level": "major"
    },
    {
+    "title": "Order complete for Winter's  must-have items from her bag, totally verifiable @ GQ KOREA's MY ESSENTIALS",
+    "start": "2026-12-26T18:00:00",
+    "color": "#fe7",
+    "id": "261226_0t4Ety",
+    "created_at": "2026-12-26T00:12:03.000Z",
+    "last_updated": "2026-12-26T00:12:03.000Z",
+    "level": "major"
+   },
+   {
+    "title": "Bibbidi-Bobbidi-Boo~🧙🏻❄️(Disney Holiday Special Behind)",
+    "start": "2026-12-26T22:00:00",
+    "color": "#fe7",
+    "id": "261226_iR748K",
+    "created_at": "2026-12-26T04:02:53.000Z",
+    "last_updated": "2026-12-26T04:02:53.000Z",
+    "level": "major"
+   },
+   {
     "title": "[TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
     "start": "2026-12-29",
     "color": "#f77",
@@ -434,6 +452,28 @@
  },
  "recent_changes": [
   {
+   "date": "2026-12-26",
+   "title": "Bibbidi-Bobbidi-Boo~🧙🏻❄️(Disney Holiday Special Behind)",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=PdTQL3kQKcg"
+   ],
+   "note": "",
+   "last_edited": "2026-12-26"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Order complete for Winter's  must-have items from her bag, totally verifiable @ GQ KOREA's MY ESSENTIALS",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=wv4XUJ2RkS8"
+   ],
+   "note": "",
+   "last_edited": "2026-12-26"
+  },
+  {
    "date": "2026-12-25",
    "title": "[Weverse] live: Merry Christmas (Karina)",
    "new": true,
@@ -458,8 +498,8 @@
   {
    "date": "2026-12-24",
    "title": "In Search of a Delicious Year-End with aespa🎄",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=zwRu4x69iXY"
    ],
