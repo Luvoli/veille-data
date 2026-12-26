@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:11:39.984759+09:00",
+ "generated_at": "2026-12-26T11:14:27.869552+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -469,8 +469,8 @@
   {
    "date": "2026-12-23",
    "title": "WINTER x GQ KOREA x Cartier (Cover Story)",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=gDZeGqYVONo"
    ],
@@ -480,8 +480,8 @@
   {
    "date": "2026-12-24",
    "title": "airport (Seoul to Tokyo)",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=Ud-a2ex_m60"
    ],

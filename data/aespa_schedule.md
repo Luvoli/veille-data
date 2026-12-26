@@ -1,12 +1,12 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-26 02:11 (KST).
+Mis à jour le 2026-12-26 11:14 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-25 — [Weverse] live: Merry Christmas (Karina) [nouveau] [modifié] (édité le 2026-12-25) — https://weverse.io/aespa/live/1-182280518
 - 2026-12-25 — Let's stay together for a long time💜 (aespa Fan Meeting Behind) [nouveau] [modifié] (édité le 2026-12-25) — https://www.youtube.com/watch?v=HkctMWTgT5Q
 - 2026-12-24 — In Search of a Delicious Year-End with aespa🎄 [nouveau] [modifié] (édité le 2026-12-24) — https://www.youtube.com/watch?v=zwRu4x69iXY
-- 2026-12-23 — WINTER x GQ KOREA x Cartier (Cover Story) [nouveau] [modifié] (édité le 2026-12-23) — https://www.youtube.com/watch?v=gDZeGqYVONo
-- 2026-12-24 — airport (Seoul to Tokyo) [nouveau] [modifié] (édité le 2026-12-23) — https://www.youtube.com/watch?v=Ud-a2ex_m60
+- 2026-12-23 — WINTER x GQ KOREA x Cartier (Cover Story)  (édité le 2026-12-23) — https://www.youtube.com/watch?v=gDZeGqYVONo
+- 2026-12-24 — airport (Seoul to Tokyo)  (édité le 2026-12-23) — https://www.youtube.com/watch?v=Ud-a2ex_m60
 - 2026-12-23 — KISS N TELL (English Ver.) (Special Video) @ 2026 FAN MEETING "MY, ae Missed You"  (édité le 2026-12-23) — https://www.youtube.com/watch?v=C27BIusbHNk
 - 2026-12-23 — 261223 aespa - [ae:scenes] Clocking in across KWANGYA to the Wilderness💦 (Frenz Eyedrops Behind)  (édité le 2026-12-23) — https://www.youtube.com/watch?v=VYETnP1Kh44
 - 2026-12-22 — 2026 MBC Gayo Daejejeon (MC Karina Teaser)  (édité le 2026-12-22) — https://www.youtube.com/watch?v=bTbpXTCas40
