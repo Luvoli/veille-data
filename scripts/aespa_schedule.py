@@ -24,24 +24,36 @@ HEADERS = {
 KST = dt.timezone(dt.timedelta(hours=9))
 
 
+def post(s, path, **kwargs):
+    """POST avec nouvelles tentatives si le site est lent ou en erreur."""
+    waits = [15, 45, 90]
+    for i in range(len(waits) + 1):
+        try:
+            r = s.post(f"{BASE}{path}", timeout=60, **kwargs)
+            r.raise_for_status()
+            return r
+        except requests.RequestException as e:
+            if i == len(waits):
+                raise
+            print(f"{path} : {type(e).__name__}, nouvel essai dans {waits[i]} s")
+            time.sleep(waits[i])
+
+
 def get_client_id(s):
-    r = s.post(f"{BASE}/ajax", data="getID", timeout=30)
-    r.raise_for_status()
+    r = post(s, "/ajax", data="getID")
     return r.text.strip()
 
 
 def get_month(s, cid, year, month):
     body = {"value_route": "emit", "value_message": [cid, str(year), f"{month:02d}", GROUP]}
-    r = s.post(f"{BASE}/emit", json=body, timeout=60)
-    r.raise_for_status()
+    r = post(s, "/emit", json=body)
     data = r.json()
     return data.get("result", [])
 
 
 def get_recent(s, cid):
     body = {"value_ID": cid, "value_route": "getRecentlyUpdatedEvents", "value_group": GROUP}
-    r = s.post(f"{BASE}/getRecentlyUpdatedEvents", json=body, timeout=60)
-    r.raise_for_status()
+    r = post(s, "/getRecentlyUpdatedEvents", json=body)
     raw = r.json().get("lastUpdatedHTML", "")
     items = []
     # un bloc <table> par événement
