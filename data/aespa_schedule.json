@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T10:23:47.770326+09:00",
+ "generated_at": "2026-12-28T01:54:13.557053+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -476,8 +476,8 @@
   {
    "date": "2026-12-25",
    "title": "[Weverse] live: Merry Christmas (Karina)",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://weverse.io/aespa/live/1-182280518"
    ],
@@ -487,8 +487,8 @@
   {
    "date": "2026-12-25",
    "title": "Let's stay together for a long time💜 (aespa Fan Meeting Behind)",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=HkctMWTgT5Q"
    ],
