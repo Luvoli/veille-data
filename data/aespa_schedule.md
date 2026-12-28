@@ -1,9 +1,9 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-28 01:54 (KST).
+Mis à jour le 2026-12-28 11:02 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-26 — Bibbidi-Bobbidi-Boo~🧙🏻❄️(Disney Holiday Special Behind) [nouveau] [modifié] (édité le 2026-12-26) — https://www.youtube.com/watch?v=PdTQL3kQKcg
-- 2026-12-26 — Order complete for Winter's  must-have items from her bag, totally verifiable @ GQ KOREA's MY ESSENTIALS [nouveau] [modifié] (édité le 2026-12-26) — https://www.youtube.com/watch?v=wv4XUJ2RkS8
+- 2026-12-26 — Order complete for Winter's  must-have items from her bag, totally verifiable @ GQ KOREA's MY ESSENTIALS  (édité le 2026-12-26) — https://www.youtube.com/watch?v=wv4XUJ2RkS8
 - 2026-12-25 — [Weverse] live: Merry Christmas (Karina)  (édité le 2026-12-25) — https://weverse.io/aespa/live/1-182280518
 - 2026-12-25 — Let's stay together for a long time💜 (aespa Fan Meeting Behind)  (édité le 2026-12-25) — https://www.youtube.com/watch?v=HkctMWTgT5Q
 - 2026-12-24 — In Search of a Delicious Year-End with aespa🎄  (édité le 2026-12-24) — https://www.youtube.com/watch?v=zwRu4x69iXY
@@ -12,8 +12,6 @@ Mis à jour le 2026-12-28 01:54 (KST).
 - 2026-12-23 — KISS N TELL (English Ver.) (Special Video) @ 2026 FAN MEETING "MY, ae Missed You"  (édité le 2026-12-23) — https://www.youtube.com/watch?v=C27BIusbHNk
 - 2026-12-23 — 261223 aespa - [ae:scenes] Clocking in across KWANGYA to the Wilderness💦 (Frenz Eyedrops Behind)  (édité le 2026-12-23) — https://www.youtube.com/watch?v=VYETnP1Kh44
 - 2026-12-22 — 2026 MBC Gayo Daejejeon (MC Karina Teaser)  (édité le 2026-12-22) — https://www.youtube.com/watch?v=bTbpXTCas40
-- 2026-12-22 — John Park meets both aespa and the Avengers  (édité le 2026-12-22) — https://www.youtube.com/watch?v=jIMU7qc_i6k
-- 2026-12-30 — Pre-recording "MBC Gayo Daejejeon"  (édité le 2026-12-21) — https://weverse.io/aespa/notice/42028
 
 ## 2026-12
 - 2026-12-01 10:00 — [TV] ABC "The Wonderful World of Disney: Holiday Spectacular" [ajouté 2026-11-19, modifié 2026-11-26]

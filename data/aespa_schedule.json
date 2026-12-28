@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:54:13.557053+09:00",
+ "generated_at": "2026-12-28T11:02:19.136353+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -465,8 +465,8 @@
   {
    "date": "2026-12-26",
    "title": "Order complete for Winter's  must-have items from her bag, totally verifiable @ GQ KOREA's MY ESSENTIALS",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=wv4XUJ2RkS8"
    ],
@@ -560,28 +560,6 @@
    ],
    "note": "",
    "last_edited": "2026-12-22"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "John Park meets both aespa and the Avengers",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://www.youtube.com/watch?v=jIMU7qc_i6k"
-   ],
-   "note": "",
-   "last_edited": "2026-12-22"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Pre-recording \"MBC Gayo Daejejeon\"",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://weverse.io/aespa/notice/42028"
-   ],
-   "note": "",
-   "last_edited": "2026-12-21"
   }
  ]
 }
