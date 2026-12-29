@@ -1,5 +1,5 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-29 05:44 (KST).
+Mis à jour le 2026-12-29 13:11 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-26 — Bibbidi-Bobbidi-Boo~🧙🏻❄️(Disney Holiday Special Behind)  (édité le 2026-12-26) — https://www.youtube.com/watch?v=PdTQL3kQKcg
@@ -9,9 +9,6 @@ Mis à jour le 2026-12-29 05:44 (KST).
 - 2026-12-24 — In Search of a Delicious Year-End with aespa🎄  (édité le 2026-12-24) — https://www.youtube.com/watch?v=zwRu4x69iXY
 - 2026-12-23 — WINTER x GQ KOREA x Cartier (Cover Story)  (édité le 2026-12-23) — https://www.youtube.com/watch?v=gDZeGqYVONo
 - 2026-12-24 — airport (Seoul to Tokyo)  (édité le 2026-12-23) — https://www.youtube.com/watch?v=Ud-a2ex_m60
-- 2026-12-23 — KISS N TELL (English Ver.) (Special Video) @ 2026 FAN MEETING "MY, ae Missed You"  (édité le 2026-12-23) — https://www.youtube.com/watch?v=C27BIusbHNk
-- 2026-12-23 — 261223 aespa - [ae:scenes] Clocking in across KWANGYA to the Wilderness💦 (Frenz Eyedrops Behind)  (édité le 2026-12-23) — https://www.youtube.com/watch?v=VYETnP1Kh44
-- 2026-12-22 — 2026 MBC Gayo Daejejeon (MC Karina Teaser)  (édité le 2026-12-22) — https://www.youtube.com/watch?v=bTbpXTCas40
 
 ## 2026-12
 - 2026-12-01 10:00 — [TV] ABC "The Wonderful World of Disney: Holiday Spectacular" [ajouté 2026-11-19, modifié 2026-11-26]
