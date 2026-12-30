@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:37:34.865264+09:00",
+ "generated_at": "2026-12-31T02:36:34.214320+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2026-12": [
@@ -315,7 +315,7 @@
     "color": "#f77",
     "id": "261226_7vzA1G",
     "created_at": "2026-12-10T08:27:53.000Z",
-    "last_updated": "2026-12-10T08:27:53.000Z",
+    "last_updated": "2026-12-29T18:49:35.000Z",
     "level": "major"
    },
    {
@@ -361,6 +361,15 @@
     "id": "261231_75Pnvl",
     "created_at": "2026-11-22T16:52:33.000Z",
     "last_updated": "2026-12-13T20:52:40.000Z",
+    "level": "major"
+   },
+   {
+    "title": "[TV] CNN's New Years Eve",
+    "start": "2026-12-31T21:00:00",
+    "color": "#f77",
+    "id": "261231_n51itw",
+    "created_at": "2026-12-29T18:51:06.000Z",
+    "last_updated": "2026-12-29T18:51:20.000Z",
     "level": "major"
    }
   ],
@@ -451,6 +460,28 @@
   ]
  },
  "recent_changes": [
+  {
+   "date": "2026-12-31",
+   "title": "[TV] CNN's New Years Eve",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.instagram.com/p/DhgwI4XF3_x/"
+   ],
+   "note": "",
+   "last_edited": "2026-12-29"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "[TV] ABC \"The Disney Parks Magical Christmas Day Parade\"",
+   "new": false,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=IrNCGP5n1cY"
+   ],
+   "note": "",
+   "last_edited": "2026-12-29"
+  },
   {
    "date": "2026-12-26",
    "title": "Bibbidi-Bobbidi-Boo~🧙🏻❄️(Disney Holiday Special Behind)",

@@ -1,7 +1,9 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-30 11:37 (KST).
+Mis à jour le 2026-12-31 02:36 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
+- 2026-12-31 — [TV] CNN's New Years Eve [nouveau] [modifié] (édité le 2026-12-29) — https://www.instagram.com/p/DhgwI4XF3_x/
+- 2026-12-26 — [TV] ABC "The Disney Parks Magical Christmas Day Parade" [modifié] (édité le 2026-12-29) — https://www.youtube.com/watch?v=IrNCGP5n1cY
 - 2026-12-26 — Bibbidi-Bobbidi-Boo~🧙🏻❄️(Disney Holiday Special Behind)  (édité le 2026-12-26) — https://www.youtube.com/watch?v=PdTQL3kQKcg
 - 2026-12-26 — Order complete for Winter's  must-have items from her bag, totally verifiable @ GQ KOREA's MY ESSENTIALS  (édité le 2026-12-26) — https://www.youtube.com/watch?v=wv4XUJ2RkS8
 - 2026-12-25 — [Weverse] live: Merry Christmas (Karina)  (édité le 2026-12-25) — https://weverse.io/aespa/live/1-182280518
@@ -42,12 +44,13 @@ Mis à jour le 2026-12-30 11:37 (KST).
 - 2026-12-25 16:30 — [TV] Music Station 'Xmas Special in 2026' [ajouté 2026-11-27, modifié 2026-11-27]
 - 2026-12-25 22:00 — Let's stay together for a long time💜 (aespa Fan Meeting Behind) [ajouté 2026-12-25, modifié 2026-12-25]
 - 2026-12-25 22:04 — [Weverse] live: Merry Christmas (Karina) [ajouté 2026-12-25, modifié 2026-12-25]
-- 2026-12-26 00:00 — [TV] ABC "The Disney Parks Magical Christmas Day Parade" [ajouté 2026-12-10, modifié 2026-12-10]
+- 2026-12-26 00:00 — [TV] ABC "The Disney Parks Magical Christmas Day Parade" [ajouté 2026-12-10, modifié 2026-12-29]
 - 2026-12-26 18:00 — Order complete for Winter's  must-have items from her bag, totally verifiable @ GQ KOREA's MY ESSENTIALS [ajouté 2026-12-26, modifié 2026-12-26]
 - 2026-12-26 22:00 — Bibbidi-Bobbidi-Boo~🧙🏻❄️(Disney Holiday Special Behind) [ajouté 2026-12-26, modifié 2026-12-26]
 - 2026-12-29 — [TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN [ajouté 2026-12-14, modifié 2026-12-14]
 - 2026-12-30 16:30 — Pre-recording "MBC Gayo Daejejeon" [ajouté 2026-12-21, modifié 2026-12-21]
 - 2026-12-31 20:50 — [TV] MBC Gayo Daejejeon (MC Karina) [ajouté 2026-11-22, modifié 2026-12-13]
+- 2026-12-31 21:00 — [TV] CNN's New Years Eve [ajouté 2026-12-29, modifié 2026-12-29]
 
 ## 2027-01
 - 2027-01-15 — 2026-27 SYNK : COMPLæXITY TOUR @ Manchester [ajouté 2026-05-10, modifié 2026-05-10]
