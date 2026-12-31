@@ -1,379 +1,26 @@
 {
- "generated_at": "2026-12-31T11:29:54.978578+09:00",
+ "generated_at": "2027-01-01T02:49:07.102789+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
-  "2026-12": [
-   {
-    "title": "[TV] ABC \"The Wonderful World of Disney: Holiday Spectacular\"",
-    "start": "2026-12-01T10:00:00",
-    "color": "#f77",
-    "id": "261201_i266lW",
-    "created_at": "2026-11-19T15:24:53.000Z",
-    "last_updated": "2026-11-26T15:20:42.000Z",
-    "level": "major"
-   },
-   {
-    "title": "Ralph Lauren Holiday Experience 2026 @ COEX Plaza",
-    "start": "2026-12-01T17:00:00",
-    "color": "#f77",
-    "id": "261201_m6C4xS",
-    "created_at": "2026-11-27T14:32:00.000Z",
-    "last_updated": "2026-11-27T14:32:00.000Z",
-    "level": "major"
-   },
-   {
-    "title": "aespa x Eartha Kitt \"Santa Baby\" Official Visualizer",
-    "start": "2026-12-02T14:00:00",
-    "color": "#7cf",
-    "id": "261202_Piiq2m",
-    "created_at": "2026-12-01T21:04:17.000Z",
-    "last_updated": "2026-12-01T21:04:17.000Z",
-    "level": "major"
-   },
-   {
-    "title": "[ae:scenes] Aeri-jjang Trapped in a 'Prison of Compliments' 🥰✨ (GISELLE Cosmopolitan Photoshoot Behind the Scenes)",
-    "start": "2026-12-02T22:00:00",
-    "color": "#fe7",
-    "id": "261202_ginYEK",
-    "created_at": "2026-12-02T14:45:10.000Z",
-    "last_updated": "2026-12-02T14:45:10.000Z",
-    "level": "major"
-   },
-   {
-    "title": "Maison Boucheron 'Winter in Paris' Opening Event @ Grand Hyatt Seoul (Karina)",
-    "start": "2026-12-03T16:00:00",
-    "color": "#f77",
-    "id": "261203_0A876j",
-    "created_at": "2026-12-01T21:25:12.000Z",
-    "last_updated": "2026-12-02T22:17:14.000Z",
-    "level": "major"
-   },
-   {
-    "title": "Seoul to Hangzhou (Ningning)",
-    "start": "2026-12-04T11:00:00",
-    "color": "#bff",
-    "id": "261204_5y4Er8",
-    "created_at": "2026-12-03T18:04:13.000Z",
-    "last_updated": "2026-12-03T18:04:13.000Z",
-    "level": "minor"
-   },
-   {
-    "title": "[Coupang Play] Just Makeup Season 2 (Winter)",
-    "start": "2026-12-04T17:00:00",
-    "color": "#f77",
-    "id": "261204_8pNvB1",
-    "created_at": "2026-11-19T13:57:42.000Z",
-    "last_updated": "2026-11-19T13:57:42.000Z",
-    "level": "major"
-   },
-   {
-    "title": "BVLGARI Hangzhou MixC Light-up Ceremony (Ningning)",
-    "start": "2026-12-04T19:30:00",
-    "color": "#f77",
-    "id": "261204_CbY98o",
-    "created_at": "2026-12-04T03:33:13.000Z",
-    "last_updated": "2026-12-04T03:33:13.000Z",
-    "level": "major"
-   },
-   {
-    "title": "[ae:scenes] A gaze you desperately want to get entangled in 🖤 (NINGNING W Korea X GUCCI behind)",
-    "start": "2026-12-04T22:00:00",
-    "color": "#fe7",
-    "id": "261204_718g3Q",
-    "created_at": "2026-12-04T04:03:14.000Z",
-    "last_updated": "2026-12-04T04:03:14.000Z",
-    "level": "major"
-   },
-   {
-    "title": "[Weverse] live: Ch (Winter)",
-    "start": "2026-12-04T22:18:00",
-    "color": "#fe7",
-    "id": "261204_80B804",
-    "created_at": "2026-12-04T23:52:11.000Z",
-    "last_updated": "2026-12-04T23:52:11.000Z",
-    "level": "major"
-   },
-   {
-    "title": "Seoul to Tokyo (Giselle & Ningning)",
-    "start": "2026-12-07T15:00:00",
-    "color": "#bff",
-    "id": "261207_j9F95P",
-    "created_at": "2026-12-06T23:04:15.000Z",
-    "last_updated": "2026-12-06T23:04:15.000Z",
-    "level": "minor"
-   },
-   {
-    "title": "Seeing MY warms my heart🖤❤️ │ Happy Birthday NINGNING🦋 (2026 NINGNING B-day PARTY: '02/ECHOES Behind)",
-    "start": "2026-12-07T22:00:00",
-    "color": "#fe7",
-    "id": "261207_Ob3DRO",
-    "created_at": "2026-12-08T14:42:55.000Z",
-    "last_updated": "2026-12-08T14:42:55.000Z",
-    "level": "major"
-   },
-   {
-    "title": "[Weverse] live (Karina)",
-    "start": "2026-12-09T01:18:00",
-    "color": "#fe7",
-    "id": "261209_t8x08W",
-    "created_at": "2026-12-08T15:11:03.000Z",
-    "last_updated": "2026-12-08T15:11:03.000Z",
-    "level": "major"
-   },
-   {
-    "title": "Seoul to Tokyo (Karina & Winter)",
-    "start": "2026-12-09T07:30:00",
-    "color": "#bff",
-    "id": "261209_c2sjsG",
-    "created_at": "2026-12-08T14:41:32.000Z",
-    "last_updated": "2026-12-08T14:41:32.000Z",
-    "level": "minor"
-   },
-   {
-    "title": "Fuji TV \"FNS Kayousai 2026\"",
-    "start": "2026-12-09T18:30:00",
-    "color": "#f77",
-    "id": "261209_N3R83U",
-    "created_at": "2026-11-02T14:20:59.000Z",
-    "last_updated": "2026-11-02T14:20:59.000Z",
-    "level": "major"
-   },
-   {
-    "title": "\"KISS N TELL Happy Holiday Event\" (Fansign) in Tokyo",
-    "start": "2026-12-10",
-    "color": "#bff",
-    "id": "261210_vuYv0z",
-    "created_at": "2026-11-12T18:08:02.000Z",
-    "last_updated": "2026-11-12T18:08:53.000Z",
-    "level": "major"
-   },
-   {
-    "title": "It's a really precious song to me 🎤🎶│ Happy Birthday GISELLE🌙 (2026 GISELLE B-day PARTY 'In MY Blood' & 'Love Riot' MV Behind)",
-    "start": "2026-12-11T22:00:00",
-    "color": "#fe7",
-    "id": "261211_02niJa",
-    "created_at": "2026-12-11T04:06:38.000Z",
-    "last_updated": "2026-12-11T04:06:38.000Z",
-    "level": "major"
-   },
-   {
-    "title": "Filming for \"2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN\"",
-    "start": "2026-12-12T19:00:00",
-    "color": "#f77",
-    "id": "261212_dYvEwE",
-    "created_at": "2026-09-11T02:31:37.000Z",
-    "last_updated": "2026-12-14T21:40:51.000Z",
-    "level": "major"
-   },
-   {
-    "title": "airport (Tokyo to Seoul) (Karina & Winter)",
-    "start": "2026-12-13T04:30:00",
-    "color": "#bff",
-    "id": "261213_Gs0BLw",
-    "created_at": "2026-12-12T17:43:48.000Z",
-    "last_updated": "2026-12-13T20:52:21.000Z",
-    "level": "minor"
-   },
-   {
-    "title": "airport (Tokyo to Seoul) (Ningning)",
-    "start": "2026-12-14T13:00:00",
-    "color": "#bff",
-    "id": "261214_k97oKx",
-    "created_at": "2026-12-13T20:57:21.000Z",
-    "last_updated": "2026-12-13T20:57:21.000Z",
-    "level": "minor"
-   },
-   {
-    "title": "Everyday Goddess (oligio x KARINA Campaign Film)",
-    "start": "2026-12-16T00:00:00",
-    "color": "#f77",
-    "id": "261216_X0sc8U",
-    "created_at": "2026-12-15T06:19:35.000Z",
-    "last_updated": "2026-12-15T06:19:35.000Z",
-    "level": "major"
-   },
-   {
-    "title": "Santa Baby + Jingle Bell Rock @ 2026 FAN MEETING \"MY, ae Missed You\"",
-    "start": "2026-12-17T20:00:00",
-    "color": "#bff",
-    "id": "261217_2Z5PZ0",
-    "created_at": "2026-12-17T05:32:14.000Z",
-    "last_updated": "2026-12-17T05:32:56.000Z",
-    "level": "major"
-   },
-   {
-    "title": "[Instagram] live (Giselle)",
-    "start": "2026-12-18T17:50:00",
-    "color": "#fe7",
-    "id": "261218_5m12yX",
-    "created_at": "2026-12-18T00:21:56.000Z",
-    "last_updated": "2026-12-18T00:21:56.000Z",
-    "level": "major"
-   },
-   {
-    "title": "[ae:scenes] Welcome to the Dollhouse 💖 (WINTER Cosmopolitan Photoshoot Behind)",
-    "start": "2026-12-19T22:00:00",
-    "color": "#fe7",
-    "id": "261219_Sz2LBK",
-    "created_at": "2026-12-19T05:09:09.000Z",
-    "last_updated": "2026-12-19T05:09:09.000Z",
-    "level": "major"
-   },
-   {
-    "title": "John Park meets both aespa and the Avengers",
-    "start": "2026-12-22T17:00:00",
-    "color": "#fe7",
-    "id": "261222_9jazrE",
-    "created_at": "2026-12-22T01:03:53.000Z",
-    "last_updated": "2026-12-22T01:03:53.000Z",
-    "level": "major"
-   },
-   {
-    "title": "2026 MBC Gayo Daejejeon (MC Karina Teaser)",
-    "start": "2026-12-22T18:00:00",
-    "color": "#f77",
-    "id": "261222_56a688",
-    "created_at": "2026-12-22T16:45:16.000Z",
-    "last_updated": "2026-12-22T16:45:16.000Z",
-    "level": "major"
-   },
-   {
-    "title": "KISS N TELL (English Ver.) (Special Video) @ 2026 FAN MEETING \"MY, ae Missed You\"",
-    "start": "2026-12-23T20:00:00",
-    "color": "#bff",
-    "id": "261223_lT42XG",
-    "created_at": "2026-12-23T04:12:36.000Z",
-    "last_updated": "2026-12-23T04:12:36.000Z",
-    "level": "major"
-   },
-   {
-    "title": "WINTER x GQ KOREA x Cartier (Cover Story)",
-    "start": "2026-12-23T20:00:00",
-    "color": "#fe7",
-    "id": "261223_4I38og",
-    "created_at": "2026-12-23T21:53:32.000Z",
-    "last_updated": "2026-12-23T21:53:32.000Z",
-    "level": "major"
-   },
-   {
-    "title": "261223 aespa - [ae:scenes] Clocking in across KWANGYA to the Wilderness💦 (Frenz Eyedrops Behind)",
-    "start": "2026-12-23T22:00:00",
-    "color": "#fe7",
-    "id": "261223_fSVdWt",
-    "created_at": "2026-12-23T04:02:49.000Z",
-    "last_updated": "2026-12-23T04:02:49.000Z",
-    "level": "major"
-   },
-   {
-    "title": "airport (Seoul to Tokyo)",
-    "start": "2026-12-24T14:30:00",
-    "color": "#bff",
-    "id": "261224_Pm7qGD",
-    "created_at": "2026-12-23T21:52:15.000Z",
-    "last_updated": "2026-12-23T21:52:15.000Z",
-    "level": "minor"
-   },
-   {
-    "title": "In Search of a Delicious Year-End with aespa🎄",
-    "start": "2026-12-24T22:00:00",
-    "color": "#fe7",
-    "id": "261224_7V3670",
-    "created_at": "2026-12-24T04:03:26.000Z",
-    "last_updated": "2026-12-24T04:03:26.000Z",
-    "level": "major"
-   },
-   {
-    "title": "[TV] Music Station 'Xmas Special in 2026'",
-    "start": "2026-12-25T16:30:00",
-    "color": "#f77",
-    "id": "261225_7x5cFp",
-    "created_at": "2026-11-27T04:23:19.000Z",
-    "last_updated": "2026-11-27T04:23:19.000Z",
-    "level": "major"
-   },
-   {
-    "title": "Let's stay together for a long time💜 (aespa Fan Meeting Behind)",
-    "start": "2026-12-25T22:00:00",
-    "color": "#fe7",
-    "id": "261225_17RJ6U",
-    "created_at": "2026-12-25T04:02:37.000Z",
-    "last_updated": "2026-12-25T04:02:37.000Z",
-    "level": "major"
-   },
-   {
-    "title": "[Weverse] live: Merry Christmas (Karina)",
-    "start": "2026-12-25T22:04:00",
-    "color": "#fe7",
-    "id": "261225_BeGyIp",
-    "created_at": "2026-12-25T04:07:24.000Z",
-    "last_updated": "2026-12-25T04:07:24.000Z",
-    "level": "major"
-   },
-   {
-    "title": "[TV] ABC \"The Disney Parks Magical Christmas Day Parade\"",
-    "start": "2026-12-26T00:00:00",
-    "color": "#f77",
-    "id": "261226_7vzA1G",
-    "created_at": "2026-12-10T08:27:53.000Z",
-    "last_updated": "2026-12-29T18:49:35.000Z",
-    "level": "major"
-   },
-   {
-    "title": "Order complete for Winter's  must-have items from her bag, totally verifiable @ GQ KOREA's MY ESSENTIALS",
-    "start": "2026-12-26T18:00:00",
-    "color": "#fe7",
-    "id": "261226_0t4Ety",
-    "created_at": "2026-12-26T00:12:03.000Z",
-    "last_updated": "2026-12-26T00:12:03.000Z",
-    "level": "major"
-   },
-   {
-    "title": "Bibbidi-Bobbidi-Boo~🧙🏻❄️(Disney Holiday Special Behind)",
-    "start": "2026-12-26T22:00:00",
-    "color": "#fe7",
-    "id": "261226_iR748K",
-    "created_at": "2026-12-26T04:02:53.000Z",
-    "last_updated": "2026-12-26T04:02:53.000Z",
-    "level": "major"
-   },
-   {
-    "title": "[TV] 2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-    "start": "2026-12-29",
-    "color": "#f77",
-    "id": "261229_468eKY",
-    "created_at": "2026-12-14T21:40:07.000Z",
-    "last_updated": "2026-12-14T21:40:07.000Z",
-    "level": "major"
-   },
-   {
-    "title": "Pre-recording \"MBC Gayo Daejejeon\"",
-    "start": "2026-12-30T16:30:00",
-    "color": "#f77",
-    "id": "261230_43Dv7P",
-    "created_at": "2026-12-21T20:44:38.000Z",
-    "last_updated": "2026-12-21T20:44:38.000Z",
-    "level": "major"
-   },
-   {
-    "title": "[TV] MBC Gayo Daejejeon (MC Karina)",
-    "start": "2026-12-31T20:50:00",
-    "color": "#f77",
-    "id": "261231_75Pnvl",
-    "created_at": "2026-11-22T16:52:33.000Z",
-    "last_updated": "2026-12-13T20:52:40.000Z",
-    "level": "major"
-   },
-   {
-    "title": "[TV] CNN's New Years Eve",
-    "start": "2026-12-31T21:00:00",
-    "color": "#f77",
-    "id": "261231_n51itw",
-    "created_at": "2026-12-29T18:51:06.000Z",
-    "last_updated": "2026-12-29T18:51:20.000Z",
-    "level": "major"
-   }
-  ],
   "2027-01": [
+   {
+    "title": "[TV] 2026 MBC Gayo Daejejeon",
+    "start": "2027-01-01T00:45:00",
+    "color": "#f77",
+    "id": "270101_Y7E09U",
+    "created_at": "2026-12-31T07:25:42.000Z",
+    "last_updated": "2026-12-31T07:25:42.000Z",
+    "level": "major"
+   },
+   {
+    "title": "\"For Lovers Who Hesitate\" WINTER Cover",
+    "start": "2027-01-01T01:00:00",
+    "color": "#7cf",
+    "id": "270101_7tLTbL",
+    "created_at": "2026-12-31T07:05:36.000Z",
+    "last_updated": "2026-12-31T07:05:36.000Z",
+    "level": "major"
+   },
    {
     "title": "2026-27 SYNK : COMPLæXITY TOUR @ Manchester",
     "start": "2027-01-15",
@@ -457,9 +104,51 @@
     "last_updated": "2026-05-10T21:15:36.000Z",
     "level": "major"
    }
+  ],
+  "2027-03": [
+   {
+    "title": "2027 SYNK : COMPLæXITY TOUR @ TOKYO DAY 1",
+    "start": "2027-03-06T18:30:00",
+    "color": "#bff",
+    "id": "270306_U6hQRO",
+    "created_at": "2026-11-16T00:07:03.000Z",
+    "last_updated": "2026-11-16T00:07:47.000Z",
+    "level": "major"
+   },
+   {
+    "title": "2027 SYNK : COMPLæXITY TOUR @ TOKYO DAY 2",
+    "start": "2027-03-07T16:00:00",
+    "color": "#bff",
+    "id": "270307_zXfjNv",
+    "created_at": "2026-11-16T00:07:37.000Z",
+    "last_updated": "2026-11-16T00:07:37.000Z",
+    "level": "major"
+   }
   ]
  },
  "recent_changes": [
+  {
+   "date": "2027-01-01",
+   "title": "[TV] 2026 MBC Gayo Daejejeon",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=RWxQzm0J4NM"
+   ],
+   "note": "",
+   "last_edited": "2026-12-31"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "\"For Lovers Who Hesitate\" WINTER Cover",
+   "new": true,
+   "updated": true,
+   "links": [
+    "https://www.youtube.com/watch?v=pKXURq9SpvM"
+   ],
+   "note": "",
+   "last_edited": "2026-12-31"
+  },
   {
    "date": "2026-12-31",
    "title": "[TV] CNN's New Years Eve",
