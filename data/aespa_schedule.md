@@ -1,13 +1,11 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2026-12-31 02:36 (KST).
+Mis à jour le 2026-12-31 11:29 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2026-12-31 — [TV] CNN's New Years Eve [nouveau] [modifié] (édité le 2026-12-29) — https://www.instagram.com/p/DhgwI4XF3_x/
 - 2026-12-26 — [TV] ABC "The Disney Parks Magical Christmas Day Parade" [modifié] (édité le 2026-12-29) — https://www.youtube.com/watch?v=IrNCGP5n1cY
 - 2026-12-26 — Bibbidi-Bobbidi-Boo~🧙🏻❄️(Disney Holiday Special Behind)  (édité le 2026-12-26) — https://www.youtube.com/watch?v=PdTQL3kQKcg
 - 2026-12-26 — Order complete for Winter's  must-have items from her bag, totally verifiable @ GQ KOREA's MY ESSENTIALS  (édité le 2026-12-26) — https://www.youtube.com/watch?v=wv4XUJ2RkS8
-- 2026-12-25 — [Weverse] live: Merry Christmas (Karina)  (édité le 2026-12-25) — https://weverse.io/aespa/live/1-182280518
-- 2026-12-25 — Let's stay together for a long time💜 (aespa Fan Meeting Behind)  (édité le 2026-12-25) — https://www.youtube.com/watch?v=HkctMWTgT5Q
 
 ## 2026-12
 - 2026-12-01 10:00 — [TV] ABC "The Wonderful World of Disney: Holiday Spectacular" [ajouté 2026-11-19, modifié 2026-11-26]
