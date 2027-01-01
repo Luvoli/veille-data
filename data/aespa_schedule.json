@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T02:49:07.102789+09:00",
+ "generated_at": "2027-01-01T11:39:08.153491+09:00",
  "source": "https://twicehub.com/aespa",
  "schedule": {
   "2027-01": [
@@ -152,8 +152,8 @@
   {
    "date": "2026-12-31",
    "title": "[TV] CNN's New Years Eve",
-   "new": true,
-   "updated": true,
+   "new": false,
+   "updated": false,
    "links": [
     "https://www.instagram.com/p/DhgwI4XF3_x/"
    ],
@@ -164,34 +164,12 @@
    "date": "2026-12-26",
    "title": "[TV] ABC \"The Disney Parks Magical Christmas Day Parade\"",
    "new": false,
-   "updated": true,
+   "updated": false,
    "links": [
     "https://www.youtube.com/watch?v=IrNCGP5n1cY"
    ],
    "note": "",
    "last_edited": "2026-12-29"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Bibbidi-Bobbidi-Boo~🧙🏻❄️(Disney Holiday Special Behind)",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://www.youtube.com/watch?v=PdTQL3kQKcg"
-   ],
-   "note": "",
-   "last_edited": "2026-12-26"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Order complete for Winter's  must-have items from her bag, totally verifiable @ GQ KOREA's MY ESSENTIALS",
-   "new": false,
-   "updated": false,
-   "links": [
-    "https://www.youtube.com/watch?v=wv4XUJ2RkS8"
-   ],
-   "note": "",
-   "last_edited": "2026-12-26"
   }
  ]
 }
