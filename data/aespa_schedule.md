@@ -1,5 +1,5 @@
 # Planning aespa (source : twicehub.com/aespa, planning tenu par des fans)
-Mis à jour le 2027-01-01 11:39 (KST).
+Mis à jour le 2027-01-02 03:06 (KST).
 
 ## Ajouts et modifications des 7 derniers jours (Recent Changes)
 - 2027-01-01 — [TV] 2026 MBC Gayo Daejejeon [nouveau] [modifié] (édité le 2026-12-31) — https://www.youtube.com/watch?v=RWxQzm0J4NM
